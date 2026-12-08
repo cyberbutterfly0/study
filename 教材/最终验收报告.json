@@ -1,0 +1,190 @@
+{
+  "checkedAt": "2026-12-09T03:06:35+08:00",
+  "contentTotals": {
+    "han_chars": 91334,
+    "mermaid_diagrams": 34,
+    "exercise_questions": 88
+  },
+  "contentErrors": [],
+  "contentWarnings": [],
+  "books": [
+    {
+      "book": "计算机网络",
+      "pdf": "导出\\计算机网络.pdf",
+      "pdfBytes": 4239603,
+      "pdfSha256": "a5d2c328ec108deb8f769148ec8f383edadd901edb56232c28dc1c32027d8fbf",
+      "pages": 108,
+      "tocEntries": 229,
+      "bookmarks": 218,
+      "externalLinks": 144,
+      "internalLinks": 229,
+      "formulas": 0,
+      "sourceFresh": true,
+      "appendixIncluded": true,
+      "appendixMarker": "外部链接只做了一次自动状态码检查",
+      "appendixMarkerFound": true,
+      "verifyPassed": true,
+      "buildPassed": true,
+      "rasterSamples": [
+        "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-001.png",
+        "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-002.png",
+        "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-013.png",
+        "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-055.png",
+        "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-108.png"
+      ],
+      "shortPages": [],
+      "buildWarnings": [],
+      "sourceFiles": [
+        {
+          "path": "01-计算机网络\\第1篇-网络模型与数据链路.md",
+          "preflightSha256": "26d5e16545d47e9d36b7008d09922d43e22eb8be5213877172fc1f0c2f328c99",
+          "actualSha256": "26d5e16545d47e9d36b7008d09922d43e22eb8be5213877172fc1f0c2f328c99",
+          "fresh": true
+        },
+        {
+          "path": "01-计算机网络\\第2篇-IP路由与传输层.md",
+          "preflightSha256": "f73f4e65de0b4988173d15486a2458dea2751c4a69bf7b9d3319cae352e7b51b",
+          "actualSha256": "f73f4e65de0b4988173d15486a2458dea2751c4a69bf7b9d3319cae352e7b51b",
+          "fresh": true
+        },
+        {
+          "path": "01-计算机网络\\第3篇-应用协议与抓包分析.md",
+          "preflightSha256": "60e5568558d7411dfc28264bf1d01d0d9d99a04511d7841fa48d7833f1a9a37b",
+          "actualSha256": "60e5568558d7411dfc28264bf1d01d0d9d99a04511d7841fa48d7833f1a9a37b",
+          "fresh": true
+        },
+        {
+          "path": "01-计算机网络\\第4篇-无线移动与网络安全.md",
+          "preflightSha256": "34f419ec4fa65069b8e413ebe28ae454d5cf9fa253435bdc701c0edca984ec80",
+          "actualSha256": "34f419ec4fa65069b8e413ebe28ae454d5cf9fa253435bdc701c0edca984ec80",
+          "fresh": true
+        },
+        {
+          "path": "01-计算机网络\\编写与验证记录.md",
+          "preflightSha256": "33b966b1c24552ff40083e458c955c5d8ba2335575207d417b8b6e63d4db4b4d",
+          "actualSha256": "33b966b1c24552ff40083e458c955c5d8ba2335575207d417b8b6e63d4db4b4d",
+          "fresh": true
+        }
+      ]
+    },
+    {
+      "book": "智能车",
+      "pdf": "导出\\智能车.pdf",
+      "pdfBytes": 4097641,
+      "pdfSha256": "7f8a9268625379303f0870c3445a45640c5c5827acfb62676d1a7aa498632690",
+      "pages": 88,
+      "tocEntries": 162,
+      "bookmarks": 154,
+      "externalLinks": 8,
+      "internalLinks": 154,
+      "formulas": 173,
+      "sourceFresh": true,
+      "appendixIncluded": true,
+      "appendixMarker": "8000–12000目标内",
+      "appendixMarkerFound": true,
+      "verifyPassed": true,
+      "buildPassed": true,
+      "rasterSamples": [
+        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-001.png",
+        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-002.png",
+        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-010.png",
+        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-045.png",
+        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-088.png"
+      ],
+      "shortPages": [],
+      "buildWarnings": [
+        "第1篇-系统架构与感知.md:61 参与者较多，嵌入 A4 后请人工检查字号。"
+      ],
+      "sourceFiles": [
+        {
+          "path": "02-智能车\\第1篇-系统架构与感知.md",
+          "preflightSha256": "c08c6973a2d2611b2315545cf979673b2cce9611aefd78a80fdc517c2840a0f6",
+          "actualSha256": "c08c6973a2d2611b2315545cf979673b2cce9611aefd78a80fdc517c2840a0f6",
+          "fresh": true
+        },
+        {
+          "path": "02-智能车\\第2篇-嵌入式采样与执行机构.md",
+          "preflightSha256": "a4f8f1cf6fb048e0103952e91afea236ca3100de4d1e5c5258e6f6c927dfc65f",
+          "actualSha256": "a4f8f1cf6fb048e0103952e91afea236ca3100de4d1e5c5258e6f6c927dfc65f",
+          "fresh": true
+        },
+        {
+          "path": "02-智能车\\第3篇-PID控制与系统联调.md",
+          "preflightSha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441",
+          "actualSha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441",
+          "fresh": true
+        },
+        {
+          "path": "02-智能车\\编写与验证记录.md",
+          "preflightSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
+          "actualSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
+          "fresh": true
+        }
+      ]
+    },
+    {
+      "book": "项目漏洞",
+      "pdf": "导出\\项目漏洞.pdf",
+      "pdfBytes": 3839731,
+      "pdfSha256": "974e94d7538c36fa7f5f1e99136497505e5076732ed584ddbab8a587ab1c901b",
+      "pages": 87,
+      "tocEntries": 185,
+      "bookmarks": 176,
+      "externalLinks": 55,
+      "internalLinks": 198,
+      "formulas": 0,
+      "sourceFresh": true,
+      "appendixIncluded": true,
+      "appendixMarker": "最终净汉字：第1篇9488",
+      "appendixMarkerFound": true,
+      "verifyPassed": true,
+      "buildPassed": true,
+      "rasterSamples": [
+        "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-001.png",
+        "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-002.png",
+        "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-011.png",
+        "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-044.png",
+        "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-087.png"
+      ],
+      "shortPages": [],
+      "buildWarnings": [
+        "第1篇-依赖解析与风险定位.md:58 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+        "第1篇-依赖解析与风险定位.md:80 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+        "第2篇-漏洞原理修复与回归.md:320 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+        "第2篇-漏洞原理修复与回归.md:332 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+        "第2篇-漏洞原理修复与回归.md:70 参与者较多，嵌入 A4 后请人工检查字号。",
+        "第3篇-持续审计与安全基线.md:167 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+        "第3篇-持续审计与安全基线.md:228 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+        "第3篇-持续审计与安全基线.md:257 原始 HTML 不执行；仅按纯文本保留标签外内容。"
+      ],
+      "sourceFiles": [
+        {
+          "path": "03-项目漏洞\\第1篇-依赖解析与风险定位.md",
+          "preflightSha256": "f3a0fa34359669d1f0f0584ce01403dc4d1d2c6ad430ec14b126e40cafa5dccb",
+          "actualSha256": "f3a0fa34359669d1f0f0584ce01403dc4d1d2c6ad430ec14b126e40cafa5dccb",
+          "fresh": true
+        },
+        {
+          "path": "03-项目漏洞\\第2篇-漏洞原理修复与回归.md",
+          "preflightSha256": "f1b5fcd4eaf21baa06c0f82b9a2d7aff6b85fcfb62fae2f644fea8c5c208b674",
+          "actualSha256": "f1b5fcd4eaf21baa06c0f82b9a2d7aff6b85fcfb62fae2f644fea8c5c208b674",
+          "fresh": true
+        },
+        {
+          "path": "03-项目漏洞\\第3篇-持续审计与安全基线.md",
+          "preflightSha256": "fa6f03a8ad3ec7e8925ab3bf055c95241af5375d2150638f4aeae717c94dcad3",
+          "actualSha256": "fa6f03a8ad3ec7e8925ab3bf055c95241af5375d2150638f4aeae717c94dcad3",
+          "fresh": true
+        },
+        {
+          "path": "03-项目漏洞\\编写与验证记录.md",
+          "preflightSha256": "9cf9959ccb033cd999649e4b762ea80387e34e979e84f0ae7cd29c6ff7bb6b10",
+          "actualSha256": "9cf9959ccb033cd999649e4b762ea80387e34e979e84f0ae7cd29c6ff7bb6b10",
+          "fresh": true
+        }
+      ]
+    }
+  ],
+  "problems": [],
+  "passed": true
+}

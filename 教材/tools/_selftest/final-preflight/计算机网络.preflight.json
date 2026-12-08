@@ -1,0 +1,218 @@
+{
+  "book": "计算机网络",
+  "sourceDir": "E:\\dsh结算\\study\\教材\\01-计算机网络",
+  "sourceFiles": [
+    {
+      "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第1篇-网络模型与数据链路.md",
+      "sha256": "26d5e16545d47e9d36b7008d09922d43e22eb8be5213877172fc1f0c2f328c99",
+      "blocks": 171
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第2篇-IP路由与传输层.md",
+      "sha256": "f73f4e65de0b4988173d15486a2458dea2751c4a69bf7b9d3319cae352e7b51b",
+      "blocks": 204
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第3篇-应用协议与抓包分析.md",
+      "sha256": "60e5568558d7411dfc28264bf1d01d0d9d99a04511d7841fa48d7833f1a9a37b",
+      "blocks": 179
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第4篇-无线移动与网络安全.md",
+      "sha256": "34f419ec4fa65069b8e413ebe28ae454d5cf9fa253435bdc701c0edca984ec80",
+      "blocks": 146
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\编写与验证记录.md",
+      "sha256": "0f26e17a0c5ff607369a887e5e9220efa5c1a9a040d77b9badd5d996bf041811",
+      "blocks": 33
+    }
+  ],
+  "version": "v1.0",
+  "sourceDate": "2026-12-09",
+  "headings": 218,
+  "mermaid": [
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第1篇-网络模型与数据链路.md",
+      "line": 60,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        781,
+        260
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第1篇-网络模型与数据链路.md",
+      "line": 226,
+      "title": "",
+      "supported": true,
+      "kind": "sequenceDiagram",
+      "canvas": [
+        656,
+        398
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第1篇-网络模型与数据链路.md",
+      "line": 273,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        300,
+        242
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第2篇-IP路由与传输层.md",
+      "line": 181,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        300,
+        380
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第2篇-IP路由与传输层.md",
+      "line": 233,
+      "title": "",
+      "supported": true,
+      "kind": "sequenceDiagram",
+      "canvas": [
+        442,
+        332
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第3篇-应用协议与抓包分析.md",
+      "line": 34,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        558,
+        246
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第3篇-应用协议与抓包分析.md",
+      "line": 76,
+      "title": "",
+      "supported": true,
+      "kind": "sequenceDiagram",
+      "canvas": [
+        442,
+        398
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第3篇-应用协议与抓包分析.md",
+      "line": 175,
+      "title": "",
+      "supported": true,
+      "kind": "sequenceDiagram",
+      "canvas": [
+        442,
+        530
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第4篇-无线移动与网络安全.md",
+      "line": 51,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        704,
+        260
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第4篇-无线移动与网络安全.md",
+      "line": 91,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        513,
+        176
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第4篇-无线移动与网络安全.md",
+      "line": 127,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        421,
+        326
+      ],
+      "warnings": []
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "capabilities": {
+    "python": "C:\\Python314\\python.exe",
+    "pythonVersion": "3.14.7",
+    "dependencies": {
+      "python-docx": true,
+      "pypdf": true,
+      "Pillow": true
+    },
+    "wordProgID": true,
+    "powershell": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+    "mmdc": null,
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "nodeVersion": "v24.21.0",
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "mermaidRenderer": "built-in SVG subset + local Chrome/Edge PNG rasterizer",
+    "pymupdfAvailable": true,
+    "pymupdfProbes": [
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\样张\\页面对照\\_renderer\\lib",
+        "returncode": 0,
+        "detail": "2.2"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.runtime\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf-runtime",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      }
+    ]
+  },
+  "expectedChapters": 4,
+  "actualChapters": 4,
+  "appendixIncluded": true,
+  "passed": true
+}

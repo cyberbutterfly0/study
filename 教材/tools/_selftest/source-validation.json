@@ -1,0 +1,33 @@
+{
+  "books": {
+    "01-计算机网络": {
+      "files": 5,
+      "mermaid": 11,
+      "formulas": 0,
+      "kinds": {
+        "flowchart": 7,
+        "sequenceDiagram": 4
+      }
+    },
+    "02-智能车": {
+      "files": 4,
+      "mermaid": 11,
+      "formulas": 173,
+      "kinds": {
+        "flowchart": 7,
+        "sequenceDiagram": 2,
+        "stateDiagram-v2": 2
+      }
+    },
+    "03-项目漏洞": {
+      "files": 4,
+      "mermaid": 12,
+      "formulas": 0,
+      "kinds": {
+        "flowchart": 11,
+        "sequenceDiagram": 1
+      }
+    }
+  },
+  "errors": []
+}

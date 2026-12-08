@@ -1,0 +1,227 @@
+{
+  "book": "项目漏洞",
+  "sourceDir": "E:\\dsh结算\\study\\教材\\03-项目漏洞",
+  "sourceFiles": [
+    {
+      "path": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第1篇-依赖解析与风险定位.md",
+      "sha256": "f3a0fa34359669d1f0f0584ce01403dc4d1d2c6ad430ec14b126e40cafa5dccb",
+      "blocks": 163
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第2篇-漏洞原理修复与回归.md",
+      "sha256": "f1b5fcd4eaf21baa06c0f82b9a2d7aff6b85fcfb62fae2f644fea8c5c208b674",
+      "blocks": 172
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第3篇-持续审计与安全基线.md",
+      "sha256": "fa6f03a8ad3ec7e8925ab3bf055c95241af5375d2150638f4aeae717c94dcad3",
+      "blocks": 180
+    }
+  ],
+  "version": "v1.0",
+  "sourceDate": "2026-12-09",
+  "headings": 165,
+  "mermaid": [
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第1篇-依赖解析与风险定位.md",
+      "line": 23,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        686,
+        260
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第1篇-依赖解析与风险定位.md",
+      "line": 115,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        750,
+        380
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第1篇-依赖解析与风险定位.md",
+      "line": 215,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        708,
+        400
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第1篇-依赖解析与风险定位.md",
+      "line": 344,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        450,
+        656
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第2篇-漏洞原理修复与回归.md",
+      "line": 19,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        686,
+        260
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第2篇-漏洞原理修复与回归.md",
+      "line": 70,
+      "title": "",
+      "supported": true,
+      "kind": "sequenceDiagram",
+      "canvas": [
+        834,
+        464
+      ],
+      "warnings": [
+        "参与者较多，嵌入 A4 后请人工检查字号。"
+      ]
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第2篇-漏洞原理修复与回归.md",
+      "line": 208,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        326,
+        656
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第2篇-漏洞原理修复与回归.md",
+      "line": 398,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        300,
+        1070
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第3篇-持续审计与安全基线.md",
+      "line": 20,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        750,
+        260
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第3篇-持续审计与安全基线.md",
+      "line": 335,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        746,
+        330
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第3篇-持续审计与安全基线.md",
+      "line": 375,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        300,
+        656
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第3篇-持续审计与安全基线.md",
+      "line": 429,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        767,
+        330
+      ],
+      "warnings": []
+    }
+  ],
+  "errors": [],
+  "warnings": [
+    "第1篇-依赖解析与风险定位.md:58 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+    "第1篇-依赖解析与风险定位.md:80 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+    "第2篇-漏洞原理修复与回归.md:320 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+    "第2篇-漏洞原理修复与回归.md:332 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+    "第3篇-持续审计与安全基线.md:167 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+    "第3篇-持续审计与安全基线.md:228 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+    "第3篇-持续审计与安全基线.md:257 原始 HTML 不执行；仅按纯文本保留标签外内容。"
+  ],
+  "capabilities": {
+    "python": "C:\\Python314\\python.exe",
+    "pythonVersion": "3.14.7",
+    "dependencies": {
+      "python-docx": true,
+      "pypdf": true,
+      "Pillow": true
+    },
+    "wordProgID": true,
+    "powershell": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+    "mmdc": null,
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "nodeVersion": "v24.21.0",
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "mermaidRenderer": "built-in SVG subset + local Chrome/Edge PNG rasterizer",
+    "pymupdfAvailable": true,
+    "pymupdfProbes": [
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\样张\\页面对照\\_renderer\\lib",
+        "returncode": 0,
+        "detail": "2.2"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.runtime\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf-runtime",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      }
+    ]
+  },
+  "passed": true
+}

@@ -1,0 +1,312 @@
+[
+  {
+    "book": "计算机网络",
+    "ident": "01-计算机网络",
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "sourceFresh": true,
+    "sourceFiles": [
+      {
+        "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第1篇-网络模型与数据链路.md",
+        "bytes": 35618,
+        "sha256": "26d5e16545d47e9d36b7008d09922d43e22eb8be5213877172fc1f0c2f328c99",
+        "currentSha256": "26d5e16545d47e9d36b7008d09922d43e22eb8be5213877172fc1f0c2f328c99",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第2篇-IP路由与传输层.md",
+        "bytes": 37275,
+        "sha256": "f73f4e65de0b4988173d15486a2458dea2751c4a69bf7b9d3319cae352e7b51b",
+        "currentSha256": "f73f4e65de0b4988173d15486a2458dea2751c4a69bf7b9d3319cae352e7b51b",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第3篇-应用协议与抓包分析.md",
+        "bytes": 38521,
+        "sha256": "60e5568558d7411dfc28264bf1d01d0d9d99a04511d7841fa48d7833f1a9a37b",
+        "currentSha256": "60e5568558d7411dfc28264bf1d01d0d9d99a04511d7841fa48d7833f1a9a37b",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第4篇-无线移动与网络安全.md",
+        "bytes": 33900,
+        "sha256": "34f419ec4fa65069b8e413ebe28ae454d5cf9fa253435bdc701c0edca984ec80",
+        "currentSha256": "34f419ec4fa65069b8e413ebe28ae454d5cf9fa253435bdc701c0edca984ec80",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\编写与验证记录.md",
+        "bytes": 26597,
+        "sha256": "33b966b1c24552ff40083e458c955c5d8ba2335575207d417b8b6e63d4db4b4d",
+        "currentSha256": "33b966b1c24552ff40083e458c955c5d8ba2335575207d417b8b6e63d4db4b4d",
+        "fresh": true
+      }
+    ],
+    "sourceFileCount": 5,
+    "chapterCount": 4,
+    "appendixSha256": "33b966b1c24552ff40083e458c955c5d8ba2335575207d417b8b6e63d4db4b4d",
+    "appendixCurrentSha256": "33b966b1c24552ff40083e458c955c5d8ba2335575207d417b8b6e63d4db4b4d",
+    "appendixFresh": true,
+    "appendixHeadings": 13,
+    "docx": {
+      "path": "E:\\dsh结算\\study\\教材\\导出\\计算机网络.docx",
+      "bytes": 563811,
+      "pages": 108
+    },
+    "pdf": {
+      "path": "E:\\dsh结算\\study\\教材\\导出\\计算机网络.pdf",
+      "bytes": 4239603,
+      "pages": 108
+    },
+    "toc": {
+      "page": 2,
+      "entries": 229,
+      "docxField": true,
+      "updatedFields": true
+    },
+    "bookmarks": 218,
+    "links": {
+      "external": 144,
+      "internal": 229
+    },
+    "mermaid": {
+      "count": 11,
+      "browser": [
+        "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      ],
+      "warnings": []
+    },
+    "formulas": {
+      "expected": 0,
+      "verified": 0,
+      "leaks": false
+    },
+    "layout": {
+      "a4Portrait": true,
+      "pageLayout": "/OneColumn",
+      "rightMarginOverflow": [],
+      "textOverflow": [],
+      "shortPages": []
+    },
+    "samples": [
+      "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-001.png",
+      "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-002.png",
+      "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-013.png",
+      "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-055.png",
+      "E:\\dsh结算\\study\\教材\\导出\\计算机网络_抽样页\\page-108.png"
+    ],
+    "markdownLeaks": [],
+    "missingKeyText": [],
+    "fitzErrors": [],
+    "repeatHeaders": 23,
+    "cantSplit": 0
+  },
+  {
+    "book": "智能车",
+    "ident": "02-智能车",
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "第1篇-系统架构与感知.md:61 参与者较多，嵌入 A4 后请人工检查字号。"
+    ],
+    "sourceFresh": true,
+    "sourceFiles": [
+      {
+        "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第1篇-系统架构与感知.md",
+        "bytes": 37210,
+        "sha256": "c08c6973a2d2611b2315545cf979673b2cce9611aefd78a80fdc517c2840a0f6",
+        "currentSha256": "c08c6973a2d2611b2315545cf979673b2cce9611aefd78a80fdc517c2840a0f6",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第2篇-嵌入式采样与执行机构.md",
+        "bytes": 47075,
+        "sha256": "a4f8f1cf6fb048e0103952e91afea236ca3100de4d1e5c5258e6f6c927dfc65f",
+        "currentSha256": "a4f8f1cf6fb048e0103952e91afea236ca3100de4d1e5c5258e6f6c927dfc65f",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第3篇-PID控制与系统联调.md",
+        "bytes": 39079,
+        "sha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441",
+        "currentSha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\02-智能车\\编写与验证记录.md",
+        "bytes": 14346,
+        "sha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
+        "currentSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
+        "fresh": true
+      }
+    ],
+    "sourceFileCount": 4,
+    "chapterCount": 3,
+    "appendixSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
+    "appendixCurrentSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
+    "appendixFresh": true,
+    "appendixHeadings": 13,
+    "docx": {
+      "path": "E:\\dsh结算\\study\\教材\\导出\\智能车.docx",
+      "bytes": 872978,
+      "pages": 88
+    },
+    "pdf": {
+      "path": "E:\\dsh结算\\study\\教材\\导出\\智能车.pdf",
+      "bytes": 4097641,
+      "pages": 88
+    },
+    "toc": {
+      "page": 2,
+      "entries": 162,
+      "docxField": true,
+      "updatedFields": true
+    },
+    "bookmarks": 154,
+    "links": {
+      "external": 8,
+      "internal": 154
+    },
+    "mermaid": {
+      "count": 11,
+      "browser": [
+        "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      ],
+      "warnings": [
+        "参与者较多，嵌入 A4 后请人工检查字号。"
+      ]
+    },
+    "formulas": {
+      "expected": 173,
+      "verified": 173,
+      "leaks": false
+    },
+    "layout": {
+      "a4Portrait": true,
+      "pageLayout": "/OneColumn",
+      "rightMarginOverflow": [],
+      "textOverflow": [],
+      "shortPages": []
+    },
+    "samples": [
+      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-001.png",
+      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-002.png",
+      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-010.png",
+      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-045.png",
+      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-088.png"
+    ],
+    "markdownLeaks": [],
+    "missingKeyText": [],
+    "fitzErrors": [],
+    "repeatHeaders": 10,
+    "cantSplit": 0
+  },
+  {
+    "book": "项目漏洞",
+    "ident": "03-项目漏洞",
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "第1篇-依赖解析与风险定位.md:58 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+      "第1篇-依赖解析与风险定位.md:80 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+      "第2篇-漏洞原理修复与回归.md:320 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+      "第2篇-漏洞原理修复与回归.md:332 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+      "第2篇-漏洞原理修复与回归.md:70 参与者较多，嵌入 A4 后请人工检查字号。",
+      "第3篇-持续审计与安全基线.md:167 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+      "第3篇-持续审计与安全基线.md:228 原始 HTML 不执行；仅按纯文本保留标签外内容。",
+      "第3篇-持续审计与安全基线.md:257 原始 HTML 不执行；仅按纯文本保留标签外内容。"
+    ],
+    "sourceFresh": true,
+    "sourceFiles": [
+      {
+        "path": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第1篇-依赖解析与风险定位.md",
+        "bytes": 44273,
+        "sha256": "f3a0fa34359669d1f0f0584ce01403dc4d1d2c6ad430ec14b126e40cafa5dccb",
+        "currentSha256": "f3a0fa34359669d1f0f0584ce01403dc4d1d2c6ad430ec14b126e40cafa5dccb",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第2篇-漏洞原理修复与回归.md",
+        "bytes": 41846,
+        "sha256": "f1b5fcd4eaf21baa06c0f82b9a2d7aff6b85fcfb62fae2f644fea8c5c208b674",
+        "currentSha256": "f1b5fcd4eaf21baa06c0f82b9a2d7aff6b85fcfb62fae2f644fea8c5c208b674",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\第3篇-持续审计与安全基线.md",
+        "bytes": 39434,
+        "sha256": "fa6f03a8ad3ec7e8925ab3bf055c95241af5375d2150638f4aeae717c94dcad3",
+        "currentSha256": "fa6f03a8ad3ec7e8925ab3bf055c95241af5375d2150638f4aeae717c94dcad3",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\03-项目漏洞\\编写与验证记录.md",
+        "bytes": 6595,
+        "sha256": "9cf9959ccb033cd999649e4b762ea80387e34e979e84f0ae7cd29c6ff7bb6b10",
+        "currentSha256": "9cf9959ccb033cd999649e4b762ea80387e34e979e84f0ae7cd29c6ff7bb6b10",
+        "fresh": true
+      }
+    ],
+    "sourceFileCount": 4,
+    "chapterCount": 3,
+    "appendixSha256": "9cf9959ccb033cd999649e4b762ea80387e34e979e84f0ae7cd29c6ff7bb6b10",
+    "appendixCurrentSha256": "9cf9959ccb033cd999649e4b762ea80387e34e979e84f0ae7cd29c6ff7bb6b10",
+    "appendixFresh": true,
+    "appendixHeadings": 11,
+    "docx": {
+      "path": "E:\\dsh结算\\study\\教材\\导出\\项目漏洞.docx",
+      "bytes": 796280,
+      "pages": 87
+    },
+    "pdf": {
+      "path": "E:\\dsh结算\\study\\教材\\导出\\项目漏洞.pdf",
+      "bytes": 3839731,
+      "pages": 87
+    },
+    "toc": {
+      "page": 2,
+      "entries": 185,
+      "docxField": true,
+      "updatedFields": true
+    },
+    "bookmarks": 176,
+    "links": {
+      "external": 55,
+      "internal": 198
+    },
+    "mermaid": {
+      "count": 12,
+      "browser": [
+        "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+      ],
+      "warnings": [
+        "参与者较多，嵌入 A4 后请人工检查字号。"
+      ]
+    },
+    "formulas": {
+      "expected": 0,
+      "verified": 0,
+      "leaks": false
+    },
+    "layout": {
+      "a4Portrait": true,
+      "pageLayout": "/OneColumn",
+      "rightMarginOverflow": [],
+      "textOverflow": [],
+      "shortPages": []
+    },
+    "samples": [
+      "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-001.png",
+      "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-002.png",
+      "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-011.png",
+      "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-044.png",
+      "E:\\dsh结算\\study\\教材\\导出\\项目漏洞_抽样页\\page-087.png"
+    ],
+    "markdownLeaks": [],
+    "missingKeyText": [],
+    "fitzErrors": [],
+    "repeatHeaders": 26,
+    "cantSplit": 0
+  }
+]

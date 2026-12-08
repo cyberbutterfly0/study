@@ -1,0 +1,22 @@
+# 本地构建缓存与测试运行时：可由 tools/README.md 的步骤重建
+tools/__pycache__/
+tools/_selftest/out-final/
+tools/_selftest/output/
+tools/_selftest/preflight/
+tools/.runtime/
+tools/.pymupdf/
+样张/页面对照/
+样张/_browser_*/
+样张/_annotation-background-*.pdf
+
+# 正式构建的中间目录含 Chromium 配置、缓存、SVG 和临时文档，不进入版本库
+导出/.build/
+导出/.staging/
+
+# 渲染抽查图片保留在本机，机读验证报告与正式 PDF/DOCX 纳入交付
+导出/*_抽样页/
+
+# 已被最终科技风样张取代的早期导出成品；保留生成脚本便于追溯
+样张/批注留白样张*.pdf
+样张/批注留白样张*.docx
+样张/批注留白样张*.html

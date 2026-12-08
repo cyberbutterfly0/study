@@ -1,0 +1,190 @@
+{
+  "book": "智能车",
+  "sourceDir": "E:\\dsh结算\\study\\教材\\02-智能车",
+  "sourceFiles": [
+    {
+      "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第1篇-系统架构与感知.md",
+      "sha256": "c08c6973a2d2611b2315545cf979673b2cce9611aefd78a80fdc517c2840a0f6",
+      "blocks": 175
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第2篇-嵌入式采样与执行机构.md",
+      "sha256": "a4f8f1cf6fb048e0103952e91afea236ca3100de4d1e5c5258e6f6c927dfc65f",
+      "blocks": 178
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第3篇-PID控制与系统联调.md",
+      "sha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441",
+      "blocks": 185
+    }
+  ],
+  "version": "v1.0",
+  "sourceDate": "2026-12-09",
+  "headings": 141,
+  "mermaid": [
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第1篇-系统架构与感知.md",
+      "line": 26,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        704,
+        400
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第1篇-系统架构与感知.md",
+      "line": 61,
+      "title": "",
+      "supported": false,
+      "error": "sequenceDiagram 第 12 行不受支持：Note over C,M: 数据过期或无效时收回命令。仅支持 participant/actor 与 A->>B: 文本。"
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第1篇-系统架构与感知.md",
+      "line": 151,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        300,
+        932
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第1篇-系统架构与感知.md",
+      "line": 352,
+      "title": "",
+      "supported": false,
+      "error": "不支持的 Mermaid 类型“statediagram-v2”；本工具离线支持 flowchart/graph LR、TD、TB 和 sequenceDiagram。"
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第2篇-嵌入式采样与执行机构.md",
+      "line": 11,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        691,
+        400
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第2篇-嵌入式采样与执行机构.md",
+      "line": 85,
+      "title": "",
+      "supported": false,
+      "error": "sequenceDiagram 第 11 行不受支持：Note over I,M: 中断不执行长控制计算。仅支持 participant/actor 与 A->>B: 文本。"
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第2篇-嵌入式采样与执行机构.md",
+      "line": 319,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        300,
+        1070
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第2篇-嵌入式采样与执行机构.md",
+      "line": 554,
+      "title": "",
+      "supported": false,
+      "error": "不支持的 Mermaid 类型“statediagram-v2”；本工具离线支持 flowchart/graph LR、TD、TB 和 sequenceDiagram。"
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第3篇-PID控制与系统联调.md",
+      "line": 23,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        704,
+        400
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第3篇-PID控制与系统联调.md",
+      "line": 220,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        482,
+        794
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第3篇-PID控制与系统联调.md",
+      "line": 261,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        722,
+        400
+      ],
+      "warnings": []
+    }
+  ],
+  "errors": [
+    "E:\\dsh结算\\study\\教材\\02-智能车\\第1篇-系统架构与感知.md:61 sequenceDiagram 第 12 行不受支持：Note over C,M: 数据过期或无效时收回命令。仅支持 participant/actor 与 A->>B: 文本。",
+    "E:\\dsh结算\\study\\教材\\02-智能车\\第1篇-系统架构与感知.md:352 不支持的 Mermaid 类型“statediagram-v2”；本工具离线支持 flowchart/graph LR、TD、TB 和 sequenceDiagram。",
+    "E:\\dsh结算\\study\\教材\\02-智能车\\第2篇-嵌入式采样与执行机构.md:85 sequenceDiagram 第 11 行不受支持：Note over I,M: 中断不执行长控制计算。仅支持 participant/actor 与 A->>B: 文本。",
+    "E:\\dsh结算\\study\\教材\\02-智能车\\第2篇-嵌入式采样与执行机构.md:554 不支持的 Mermaid 类型“statediagram-v2”；本工具离线支持 flowchart/graph LR、TD、TB 和 sequenceDiagram。"
+  ],
+  "warnings": [],
+  "capabilities": {
+    "python": "C:\\Python314\\python.exe",
+    "pythonVersion": "3.14.7",
+    "dependencies": {
+      "python-docx": true,
+      "pypdf": true,
+      "Pillow": true
+    },
+    "wordProgID": true,
+    "powershell": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+    "mmdc": null,
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "nodeVersion": "v24.21.0",
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "mermaidRenderer": "built-in SVG subset + local Chrome/Edge PNG rasterizer",
+    "pymupdfAvailable": true,
+    "pymupdfProbes": [
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\样张\\页面对照\\_renderer\\lib",
+        "returncode": 0,
+        "detail": "2.2"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.runtime\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf-runtime",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      }
+    ]
+  },
+  "passed": false
+}

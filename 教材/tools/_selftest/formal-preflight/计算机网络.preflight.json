@@ -1,0 +1,169 @@
+{
+  "book": "计算机网络",
+  "sourceDir": "E:\\dsh结算\\study\\教材\\01-计算机网络",
+  "sourceFiles": [
+    {
+      "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第1篇-网络模型与数据链路.md",
+      "sha256": "368da5cb743ed5396c117ff32775d3136df47f950319ca25dd791b79ca2c399d",
+      "blocks": 142
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第2篇-IP路由与传输层.md",
+      "sha256": "6de2534f6570d2039c3953cb1be5e777c70ddae6b47bd64644e388249826a0b3",
+      "blocks": 155
+    },
+    {
+      "path": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第3篇-应用协议与抓包分析.md",
+      "sha256": "fb2bf3f424f73ad56a265afb3f59de27fc3b4db6e29c919e2dd6dd0098d46df2",
+      "blocks": 142
+    }
+  ],
+  "version": "v1.0",
+  "sourceDate": "2026-12-09",
+  "headings": 139,
+  "mermaid": [
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第1篇-网络模型与数据链路.md",
+      "line": 60,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        781,
+        260
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第1篇-网络模型与数据链路.md",
+      "line": 226,
+      "title": "",
+      "supported": true,
+      "kind": "sequenceDiagram",
+      "canvas": [
+        656,
+        398
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第1篇-网络模型与数据链路.md",
+      "line": 273,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        300,
+        242
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第2篇-IP路由与传输层.md",
+      "line": 181,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        300,
+        380
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第2篇-IP路由与传输层.md",
+      "line": 233,
+      "title": "",
+      "supported": true,
+      "kind": "sequenceDiagram",
+      "canvas": [
+        442,
+        332
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第3篇-应用协议与抓包分析.md",
+      "line": 34,
+      "title": "",
+      "supported": true,
+      "kind": "flowchart",
+      "canvas": [
+        558,
+        246
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第3篇-应用协议与抓包分析.md",
+      "line": 76,
+      "title": "",
+      "supported": true,
+      "kind": "sequenceDiagram",
+      "canvas": [
+        442,
+        398
+      ],
+      "warnings": []
+    },
+    {
+      "source": "E:\\dsh结算\\study\\教材\\01-计算机网络\\第3篇-应用协议与抓包分析.md",
+      "line": 175,
+      "title": "",
+      "supported": true,
+      "kind": "sequenceDiagram",
+      "canvas": [
+        442,
+        530
+      ],
+      "warnings": []
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "capabilities": {
+    "python": "C:\\Python314\\python.exe",
+    "pythonVersion": "3.14.7",
+    "dependencies": {
+      "python-docx": true,
+      "pypdf": true,
+      "Pillow": true
+    },
+    "wordProgID": true,
+    "powershell": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+    "mmdc": null,
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "nodeVersion": "v24.21.0",
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "mermaidRenderer": "built-in SVG subset + local Chrome/Edge PNG rasterizer",
+    "pymupdfAvailable": true,
+    "pymupdfProbes": [
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\样张\\页面对照\\_renderer\\lib",
+        "returncode": 0,
+        "detail": "2.2"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.runtime\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf-runtime",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      }
+    ]
+  },
+  "passed": true
+}
