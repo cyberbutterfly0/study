@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T03:06:35+08:00",
+  "checkedAt": "2026-12-09T08:26:13+08:00",
   "contentTotals": {
     "han_chars": 91334,
     "mermaid_diagrams": 34,
@@ -70,8 +70,8 @@
     {
       "book": "智能车",
       "pdf": "导出\\智能车.pdf",
-      "pdfBytes": 4097641,
-      "pdfSha256": "7f8a9268625379303f0870c3445a45640c5c5827acfb62676d1a7aa498632690",
+      "pdfBytes": 4099582,
+      "pdfSha256": "7c063713c5ca52c189b25442d4d46e38585888a8611fd1dd95d11832d401308a",
       "pages": 88,
       "tocEntries": 162,
       "bookmarks": 154,
@@ -116,8 +116,8 @@
         },
         {
           "path": "02-智能车\\编写与验证记录.md",
-          "preflightSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
-          "actualSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
+          "preflightSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
+          "actualSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
           "fresh": true
         }
       ]

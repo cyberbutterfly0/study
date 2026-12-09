@@ -135,26 +135,26 @@
       },
       {
         "path": "E:\\dsh结算\\study\\教材\\02-智能车\\编写与验证记录.md",
-        "bytes": 14346,
-        "sha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
-        "currentSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
+        "bytes": 14446,
+        "sha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
+        "currentSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
         "fresh": true
       }
     ],
     "sourceFileCount": 4,
     "chapterCount": 3,
-    "appendixSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
-    "appendixCurrentSha256": "07a39be885aae5d6adc70c33f4b4f2e4ffa1365586da06e259b38e44adc35a94",
+    "appendixSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
+    "appendixCurrentSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
     "appendixFresh": true,
     "appendixHeadings": 13,
     "docx": {
       "path": "E:\\dsh结算\\study\\教材\\导出\\智能车.docx",
-      "bytes": 872978,
+      "bytes": 873078,
       "pages": 88
     },
     "pdf": {
       "path": "E:\\dsh结算\\study\\教材\\导出\\智能车.pdf",
-      "bytes": 4097641,
+      "bytes": 4099582,
       "pages": 88
     },
     "toc": {
