@@ -1,0 +1,55 @@
+{
+  "algorithm": "CRC-16/UMTS",
+  "width": 16,
+  "poly": "0x8005",
+  "init": "0x0000",
+  "refin": false,
+  "refout": false,
+  "xorout": "0x0000",
+  "check": "0xFEE8",
+  "source": "https://reveng.sourceforge.io/crc-catalogue/16.htm#crc.cat.crc-16-umts",
+  "passed": true,
+  "results": [
+    {
+      "name": "empty",
+      "length": 0,
+      "input_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "expected": "0x0000",
+      "actual": "0x0000",
+      "passed": true
+    },
+    {
+      "name": "catalogue_123456789",
+      "length": 9,
+      "input_sha256": "15e2b0d3c33891ebb0f1ef609ec419420c20e320ce94c65fbc8c3312448eb225",
+      "expected": "0xFEE8",
+      "actual": "0xFEE8",
+      "passed": true
+    },
+    {
+      "name": "single_00",
+      "length": 1,
+      "input_sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d",
+      "expected": "0x0000",
+      "actual": "0x0000",
+      "passed": true
+    },
+    {
+      "name": "single_FF",
+      "length": 1,
+      "input_sha256": "a8100ae6aa1940d0b663bb31cd466142ebbdbd5187131b92d93818987832eb89",
+      "expected": "0x0202",
+      "actual": "0x0202",
+      "passed": true
+    },
+    {
+      "name": "bytes_00_to_FF",
+      "length": 256,
+      "input_sha256": "40aff2e9d2d8922e47afd4648e6967497158785fbd1da870e7110266bf944880",
+      "expected": "0x3B7A",
+      "actual": "0x3B7A",
+      "passed": true
+    }
+  ],
+  "boundary": "仅Python桌面等价验证；未做C编译、嵌入式运行或整车测试。空输入与单个00同值，说明CRC不能替代长度与语义检查。"
+}

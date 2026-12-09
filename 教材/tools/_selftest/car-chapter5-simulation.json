@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "source": "E:\\dsh结算\\study\\教材\\02-智能车\\第5篇-通信与视觉协同.md",
+  "checks": [
+    "five fault-injection outputs",
+    "CRC public vector 0x29B1",
+    "26-byte CVP1 example frame 0x6D59"
+  ],
+  "stdout": [
+    "normal => accept:seq=42,age=20ms",
+    "crc_error => reject:crc",
+    "duplicate => reject:duplicate",
+    "out_of_order => reject:out_of_order",
+    "stale => reject:stale_or_future"
+  ],
+  "frame_hex": "AA 55 01 01 2A 00 40 E2 01 00 0C 00 23 01 01 B4 F8 FF 60 00 28 00 18 00 59 6D",
+  "limits": "Only the desktop Python whole-frame example was executed. C and MaixPy examples were not compiled or run; no hardware was connected."
+}

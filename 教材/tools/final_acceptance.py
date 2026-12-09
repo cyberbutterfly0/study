@@ -13,9 +13,10 @@ EXPORT = ROOT / "导出"
 BOOKS = ("计算机网络", "智能车", "项目漏洞")
 APPENDIX_MARKERS = {
     "计算机网络": "外部链接只做了一次自动状态码检查",
-    "智能车": "8000–12000目标内",
+    "智能车": "续写第4—6篇的集成复核",
     "项目漏洞": "最终净汉字：第1篇9488",
 }
+EXPECTED_SOURCE_COUNTS = {"计算机网络": 5, "智能车": 7, "项目漏洞": 4}
 
 
 def sha256(path: Path) -> str:
@@ -30,11 +31,11 @@ def main() -> int:
     quality_path = ROOT / "内容质量检查报告.json"
     quality = json.loads(quality_path.read_text(encoding="utf-8"))
     problems: list[str] = []
-    if quality["source_files_found"] != 10 or quality["expected_source_files"] != 10:
-        problems.append("正文源稿数量不是10/10")
+    if quality["source_files_found"] != 13 or quality["expected_source_files"] != 13:
+        problems.append("正文源稿数量不是13/13")
     if quality["errors"] or quality["warnings"]:
         problems.append("内容质量检查仍有错误或警告")
-    expected_totals = {"han_chars": 91334, "mermaid_diagrams": 34, "exercise_questions": 88}
+    expected_totals = {"han_chars": 125853, "mermaid_diagrams": 45, "exercise_questions": 115}
     if quality.get("totals") != expected_totals:
         problems.append(f"内容汇总不等于已核定值：{quality.get('totals')} != {expected_totals}")
 
@@ -70,7 +71,12 @@ def main() -> int:
             problems.append(f"{book} 存在Markdown泄漏、关键文字缺失或公式泄漏")
 
         sources = []
-        for item in build["expected"]["source_files"]:
+        expected_sources = build["expected"]["source_files"]
+        if len(expected_sources) != EXPECTED_SOURCE_COUNTS[book]:
+            problems.append(
+                f"{book} 构建源稿数异常：{len(expected_sources)} != {EXPECTED_SOURCE_COUNTS[book]}"
+            )
+        for item in expected_sources:
             path = Path(item["path"])
             actual = sha256(path)
             fresh = actual == item["sha256"]

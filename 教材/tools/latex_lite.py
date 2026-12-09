@@ -13,7 +13,7 @@ import re
 MathRun = tuple[str, str | None, bool]
 
 GREEK = {
-    "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ", "epsilon": "ε",
+    "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ", "epsilon": "ε", "eta": "η",
     "theta": "θ", "lambda": "λ", "mu": "μ", "nu": "ν", "pi": "π",
     "rho": "ρ", "sigma": "σ", "tau": "τ", "phi": "φ", "psi": "ψ",
     "omega": "ω", "Delta": "Δ", "Theta": "Θ", "Lambda": "Λ", "Pi": "Π",

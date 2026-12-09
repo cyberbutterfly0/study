@@ -1,0 +1,55 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "smart-car expected count is six",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "network count unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "security count unchanged",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all six chapters discovered in numeric order",
+      "passed": true,
+      "detail": "['第1篇-规则自检1.md', '第2篇-规则自检2.md', '第3篇-规则自检3.md', '第4篇-规则自检4.md', '第5篇-规则自检5.md', '第6篇-规则自检6.md', '编写与验证记录.md']"
+    },
+    {
+      "name": "exactly one canonical appendix included",
+      "passed": true,
+      "detail": "['第1篇-规则自检1.md', '第2篇-规则自检2.md', '第3篇-规则自检3.md', '第4篇-规则自检4.md', '第5篇-规则自检5.md', '第6篇-规则自检6.md', '编写与验证记录.md']"
+    },
+    {
+      "name": "appendix is the final input",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "appendix draft is not silently included",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "complete six-part fixture passes source validation",
+      "passed": true,
+      "detail": "[]"
+    },
+    {
+      "name": "missing sixth chapter is rejected",
+      "passed": true,
+      "detail": "[\"02-智能车 应有 6 篇正文，实际发现 5 篇：['第1篇-规则自检1.md', '第2篇-规则自检2.md', '第3篇-规则自检3.md', '第4篇-规则自检4.md', '第5篇-规则自检5.md']\"]"
+    },
+    {
+      "name": "missing canonical appendix is rejected",
+      "passed": true,
+      "detail": "['缺少 E:\\\\dsh结算\\\\study\\\\教材\\\\tools\\\\_selftest\\\\chapter-rules-kf5h141l\\\\编写与验证记录.md；正式版必须包含编写与验证记录。']"
+    }
+  ]
+}

@@ -20,3 +20,11 @@ tools/.pymupdf/
 样张/批注留白样张*.pdf
 样张/批注留白样张*.docx
 样张/批注留白样张*.html
+
+# Python 字节码与续写阶段的中间预检、失败/截断日志；最终900秒日志和验收报告保留
+__pycache__/
+tools/_selftest/expansion-preflight/
+tools/_selftest/expansion-preflight-run.json
+tools/_selftest/智能车六篇-final-build.stdout.*
+tools/_selftest/智能车六篇-final-build-eta.stdout.*
+tools/_selftest/智能车六篇-final-build-success.stdout.json

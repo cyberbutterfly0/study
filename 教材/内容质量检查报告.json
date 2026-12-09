@@ -1,13 +1,13 @@
 {
   "root": "E:\\dsh结算\\study\\教材",
-  "expected_source_files": 10,
-  "source_files_found": 10,
+  "expected_source_files": 13,
+  "source_files_found": 13,
   "errors": [],
   "warnings": [],
   "totals": {
-    "han_chars": 91334,
-    "mermaid_diagrams": 34,
-    "exercise_questions": 88
+    "han_chars": 125853,
+    "mermaid_diagrams": 45,
+    "exercise_questions": 115
   },
   "stats": [
     {
@@ -90,16 +90,55 @@
     },
     {
       "file": "02-智能车/第3篇-PID控制与系统联调.md",
-      "chars": 17683,
-      "han_chars": 9611,
-      "lines": 543,
+      "chars": 17916,
+      "han_chars": 9784,
+      "lines": 549,
       "headings": 50,
       "mermaid": 3,
       "other_code_blocks": 2,
       "urls": 0,
       "exercise_questions": 10,
       "questions_detected": 10,
-      "sha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441"
+      "sha256": "9751a58718d0c500fa8838220b89344ea156fa1ff2a3b159a19c9ab54ccbce90"
+    },
+    {
+      "file": "02-智能车/第4篇-显示与人机交互.md",
+      "chars": 23557,
+      "han_chars": 11808,
+      "lines": 687,
+      "headings": 54,
+      "mermaid": 4,
+      "other_code_blocks": 5,
+      "urls": 4,
+      "exercise_questions": 9,
+      "questions_detected": 9,
+      "sha256": "d08a64b8e074ae5c5e4407b62dd87cbec2941df6a358659d3d0b9161f3f72883"
+    },
+    {
+      "file": "02-智能车/第5篇-通信与视觉协同.md",
+      "chars": 22454,
+      "han_chars": 10661,
+      "lines": 626,
+      "headings": 43,
+      "mermaid": 4,
+      "other_code_blocks": 9,
+      "urls": 7,
+      "exercise_questions": 10,
+      "questions_detected": 16,
+      "sha256": "42e17408e4f58154d6e7dcf0cc1b2a6ac18fae726ca30e58a55d67ec87e716e3"
+    },
+    {
+      "file": "02-智能车/第6篇-整车集成与验证.md",
+      "chars": 21708,
+      "han_chars": 11877,
+      "lines": 616,
+      "headings": 45,
+      "mermaid": 3,
+      "other_code_blocks": 3,
+      "urls": 8,
+      "exercise_questions": 8,
+      "questions_detected": 8,
+      "sha256": "fa2b32bd25883451950d416a9c1a3adca099ff203a2175470bbc0c6e39076e0f"
     },
     {
       "file": "03-项目漏洞/第1篇-依赖解析与风险定位.md",

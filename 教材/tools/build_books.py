@@ -33,7 +33,7 @@ BOOK_DEFS = {
     "02-智能车": "智能车",
     "03-项目漏洞": "项目漏洞",
 }
-EXPECTED_CHAPTER_COUNTS = {"01-计算机网络": 4, "02-智能车": 3, "03-项目漏洞": 3}
+EXPECTED_CHAPTER_COUNTS = {"01-计算机网络": 4, "02-智能车": 6, "03-项目漏洞": 3}
 
 
 @dataclass

@@ -108,7 +108,8 @@
     "passed": true,
     "errors": [],
     "warnings": [
-      "第1篇-系统架构与感知.md:61 参与者较多，嵌入 A4 后请人工检查字号。"
+      "第1篇-系统架构与感知.md:61 参与者较多，嵌入 A4 后请人工检查字号。",
+      "第6篇-整车集成与验证.md:160 参与者较多，嵌入 A4 后请人工检查字号。"
     ],
     "sourceFresh": true,
     "sourceFiles": [
@@ -128,58 +129,80 @@
       },
       {
         "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第3篇-PID控制与系统联调.md",
-        "bytes": 39079,
-        "sha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441",
-        "currentSha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441",
+        "bytes": 39694,
+        "sha256": "9751a58718d0c500fa8838220b89344ea156fa1ff2a3b159a19c9ab54ccbce90",
+        "currentSha256": "9751a58718d0c500fa8838220b89344ea156fa1ff2a3b159a19c9ab54ccbce90",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第4篇-显示与人机交互.md",
+        "bytes": 49665,
+        "sha256": "d08a64b8e074ae5c5e4407b62dd87cbec2941df6a358659d3d0b9161f3f72883",
+        "currentSha256": "d08a64b8e074ae5c5e4407b62dd87cbec2941df6a358659d3d0b9161f3f72883",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第5篇-通信与视觉协同.md",
+        "bytes": 46680,
+        "sha256": "42e17408e4f58154d6e7dcf0cc1b2a6ac18fae726ca30e58a55d67ec87e716e3",
+        "currentSha256": "42e17408e4f58154d6e7dcf0cc1b2a6ac18fae726ca30e58a55d67ec87e716e3",
+        "fresh": true
+      },
+      {
+        "path": "E:\\dsh结算\\study\\教材\\02-智能车\\第6篇-整车集成与验证.md",
+        "bytes": 48141,
+        "sha256": "fa2b32bd25883451950d416a9c1a3adca099ff203a2175470bbc0c6e39076e0f",
+        "currentSha256": "fa2b32bd25883451950d416a9c1a3adca099ff203a2175470bbc0c6e39076e0f",
         "fresh": true
       },
       {
         "path": "E:\\dsh结算\\study\\教材\\02-智能车\\编写与验证记录.md",
-        "bytes": 14446,
-        "sha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
-        "currentSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
+        "bytes": 17850,
+        "sha256": "dc5fe788aa30f240fabb0e087e70ef9eb54fab86ff07e7c0eec857b5e5ab9695",
+        "currentSha256": "dc5fe788aa30f240fabb0e087e70ef9eb54fab86ff07e7c0eec857b5e5ab9695",
         "fresh": true
       }
     ],
-    "sourceFileCount": 4,
-    "chapterCount": 3,
-    "appendixSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
-    "appendixCurrentSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
+    "sourceFileCount": 7,
+    "chapterCount": 6,
+    "appendixSha256": "dc5fe788aa30f240fabb0e087e70ef9eb54fab86ff07e7c0eec857b5e5ab9695",
+    "appendixCurrentSha256": "dc5fe788aa30f240fabb0e087e70ef9eb54fab86ff07e7c0eec857b5e5ab9695",
     "appendixFresh": true,
-    "appendixHeadings": 13,
+    "appendixHeadings": 17,
     "docx": {
       "path": "E:\\dsh结算\\study\\教材\\导出\\智能车.docx",
-      "bytes": 873078,
-      "pages": 88
+      "bytes": 2089842,
+      "pages": 175
     },
     "pdf": {
       "path": "E:\\dsh结算\\study\\教材\\导出\\智能车.pdf",
-      "bytes": 4099582,
-      "pages": 88
+      "bytes": 7637277,
+      "pages": 175
     },
     "toc": {
       "page": 2,
-      "entries": 162,
+      "entries": 314,
       "docxField": true,
       "updatedFields": true
     },
-    "bookmarks": 154,
+    "bookmarks": 300,
     "links": {
-      "external": 8,
-      "internal": 154
+      "external": 37,
+      "internal": 301
     },
     "mermaid": {
-      "count": 11,
+      "count": 22,
       "browser": [
         "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
       ],
       "warnings": [
+        "参与者较多，嵌入 A4 后请人工检查字号。",
         "参与者较多，嵌入 A4 后请人工检查字号。"
       ]
     },
     "formulas": {
-      "expected": 173,
-      "verified": 173,
+      "expected": 206,
+      "verified": 206,
       "leaks": false
     },
     "layout": {
@@ -192,14 +215,14 @@
     "samples": [
       "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-001.png",
       "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-002.png",
-      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-010.png",
-      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-045.png",
-      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-088.png"
+      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-016.png",
+      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-088.png",
+      "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-175.png"
     ],
     "markdownLeaks": [],
     "missingKeyText": [],
     "fitzErrors": [],
-    "repeatHeaders": 10,
+    "repeatHeaders": 34,
     "cantSplit": 0
   },
   {

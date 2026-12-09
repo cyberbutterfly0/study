@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-09T08:26:13+08:00",
+  "checkedAt": "2026-12-09T12:31:04+08:00",
   "contentTotals": {
-    "han_chars": 91334,
-    "mermaid_diagrams": 34,
-    "exercise_questions": 88
+    "han_chars": 125853,
+    "mermaid_diagrams": 45,
+    "exercise_questions": 115
   },
   "contentErrors": [],
   "contentWarnings": [],
@@ -70,30 +70,31 @@
     {
       "book": "智能车",
       "pdf": "导出\\智能车.pdf",
-      "pdfBytes": 4099582,
-      "pdfSha256": "7c063713c5ca52c189b25442d4d46e38585888a8611fd1dd95d11832d401308a",
-      "pages": 88,
-      "tocEntries": 162,
-      "bookmarks": 154,
-      "externalLinks": 8,
-      "internalLinks": 154,
-      "formulas": 173,
+      "pdfBytes": 7637277,
+      "pdfSha256": "af1b627fa6daacad3b7b9b21695ed3d7205622a0de8736168a0f28813ae6335d",
+      "pages": 175,
+      "tocEntries": 314,
+      "bookmarks": 300,
+      "externalLinks": 37,
+      "internalLinks": 301,
+      "formulas": 206,
       "sourceFresh": true,
       "appendixIncluded": true,
-      "appendixMarker": "8000–12000目标内",
+      "appendixMarker": "续写第4—6篇的集成复核",
       "appendixMarkerFound": true,
       "verifyPassed": true,
       "buildPassed": true,
       "rasterSamples": [
         "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-001.png",
         "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-002.png",
-        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-010.png",
-        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-045.png",
-        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-088.png"
+        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-016.png",
+        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-088.png",
+        "E:\\dsh结算\\study\\教材\\导出\\智能车_抽样页\\page-175.png"
       ],
       "shortPages": [],
       "buildWarnings": [
-        "第1篇-系统架构与感知.md:61 参与者较多，嵌入 A4 后请人工检查字号。"
+        "第1篇-系统架构与感知.md:61 参与者较多，嵌入 A4 后请人工检查字号。",
+        "第6篇-整车集成与验证.md:160 参与者较多，嵌入 A4 后请人工检查字号。"
       ],
       "sourceFiles": [
         {
@@ -110,14 +111,32 @@
         },
         {
           "path": "02-智能车\\第3篇-PID控制与系统联调.md",
-          "preflightSha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441",
-          "actualSha256": "4b59b97138b591d641279f73bb5eb4c066a62e57a2926f6658f536fcbf782441",
+          "preflightSha256": "9751a58718d0c500fa8838220b89344ea156fa1ff2a3b159a19c9ab54ccbce90",
+          "actualSha256": "9751a58718d0c500fa8838220b89344ea156fa1ff2a3b159a19c9ab54ccbce90",
+          "fresh": true
+        },
+        {
+          "path": "02-智能车\\第4篇-显示与人机交互.md",
+          "preflightSha256": "d08a64b8e074ae5c5e4407b62dd87cbec2941df6a358659d3d0b9161f3f72883",
+          "actualSha256": "d08a64b8e074ae5c5e4407b62dd87cbec2941df6a358659d3d0b9161f3f72883",
+          "fresh": true
+        },
+        {
+          "path": "02-智能车\\第5篇-通信与视觉协同.md",
+          "preflightSha256": "42e17408e4f58154d6e7dcf0cc1b2a6ac18fae726ca30e58a55d67ec87e716e3",
+          "actualSha256": "42e17408e4f58154d6e7dcf0cc1b2a6ac18fae726ca30e58a55d67ec87e716e3",
+          "fresh": true
+        },
+        {
+          "path": "02-智能车\\第6篇-整车集成与验证.md",
+          "preflightSha256": "fa2b32bd25883451950d416a9c1a3adca099ff203a2175470bbc0c6e39076e0f",
+          "actualSha256": "fa2b32bd25883451950d416a9c1a3adca099ff203a2175470bbc0c6e39076e0f",
           "fresh": true
         },
         {
           "path": "02-智能车\\编写与验证记录.md",
-          "preflightSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
-          "actualSha256": "5bdb6c5ae74ec8b78c2ce18096efda768c823042ebb9675a4bf4bcee38c1c6b8",
+          "preflightSha256": "dc5fe788aa30f240fabb0e087e70ef9eb54fab86ff07e7c0eec857b5e5ab9695",
+          "actualSha256": "dc5fe788aa30f240fabb0e087e70ef9eb54fab86ff07e7c0eec857b5e5ab9695",
           "fresh": true
         }
       ]

@@ -20,6 +20,9 @@ EXPECTED = {
         "第1篇-系统架构与感知.md",
         "第2篇-嵌入式采样与执行机构.md",
         "第3篇-PID控制与系统联调.md",
+        "第4篇-显示与人机交互.md",
+        "第5篇-通信与视觉协同.md",
+        "第6篇-整车集成与验证.md",
     ],
     "03-项目漏洞": [
         "第1篇-依赖解析与风险定位.md",
@@ -29,7 +32,7 @@ EXPECTED = {
 }
 REQUIRED_TERMS = {
     "01-计算机网络": ["TCP", "UDP", "IPv4", "ARP", "VLAN", "OSPF", "BGP", "SDN", "DNS", "DHCP", "SMTP", "HTTP", "TLS", "Wireshark", "Wi-Fi", "IPsec"],
-    "02-智能车": ["STM32", "MSPM0", "GPIO", "PWM", "ADC", "DMA", "UART", "PID", "编码器", "IMU", "积分饱和", "采样周期"],
+    "02-智能车": ["STM32", "MSPM0", "GPIO", "PWM", "ADC", "DMA", "UART", "PID", "编码器", "IMU", "积分饱和", "采样周期", "OLED", "TFT", "消抖", "状态机", "K210", "ROI", "CRC", "透传", "接口契约", "故障注入", "回归矩阵"],
     "03-项目漏洞": ["CVE-2026-59409", "CVE-2026-59410", "CVE-2026-59414", "CVE-2026-104721", "CVE-2021-26291", "Maven", "SBOM", "Nacos", "Logback"],
 }
 SECRET_PATTERNS = [
@@ -64,10 +67,11 @@ def check_file(path: Path, book: str) -> tuple[list[dict], list[dict], dict]:
         add(errors, "HAN_LENGTH_OUT_OF_RANGE", 1, f"正文含 {han_chars} 个汉字；用户确认范围为每篇 8000–12000，不能用代码、标点或 Markdown 字符凑数")
     if len(text) < 9000:
         add(errors, "CONTENT_TOO_SHORT", 1, f"仅 {len(text)} 字符，需确认是否仍为未完成稿")
+    plain_lines = strip_fences(text).splitlines()
     if not lines or not lines[0].startswith("# "):
         add(errors, "MISSING_H1", 1, "文件必须以唯一一级标题开头")
-    if sum(line.startswith("# ") for line in lines) != 1:
-        add(errors, "H1_COUNT", 1, "一级标题数量不是 1")
+    if sum(line.startswith("# ") for line in plain_lines) != 1:
+        add(errors, "H1_COUNT", 1, "一级标题数量不是 1；代码围栏内的 # 注释不参与统计")
 
     fence_stack: list[tuple[str, int]] = []
     mermaid_count = 0

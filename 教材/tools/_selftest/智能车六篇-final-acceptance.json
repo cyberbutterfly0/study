@@ -1,0 +1,82 @@
+{
+  "book": "智能车",
+  "pages": 175,
+  "pdfSha256": "af1b627fa6daacad3b7b9b21695ed3d7205622a0de8736168a0f28813ae6335d",
+  "docxSha256": "91208ecacb5edf4e45b52e9cbd0332b81117861c4eab802cf1fa3422642f7872",
+  "bookmarks": 300,
+  "tocEntries": 314,
+  "externalLinks": 37,
+  "internalLinks": 301,
+  "formulas": 206,
+  "mermaid": 22,
+  "tables": 34,
+  "codeBlocks": 37,
+  "buildWarnings": [
+    "第1篇-系统架构与感知.md:61 参与者较多，嵌入 A4 后请人工检查字号。",
+    "第6篇-整车集成与验证.md:160 参与者较多，嵌入 A4 后请人工检查字号。"
+  ],
+  "verifyWarnings": [],
+  "raster": {
+    "textOverflow": [],
+    "rightMarginOverflow": [],
+    "shortPages": []
+  },
+  "checks": {
+    "buildPassed": true,
+    "verifyPassed": true,
+    "sixChaptersInOrder": true,
+    "appendixLast": true,
+    "appendixIncluded": true,
+    "sourceFresh": true,
+    "a4OneColumn": true,
+    "noOverflowOrShortPages": true,
+    "noLeaksOrMissingText": true,
+    "etaVisible": true,
+    "mermaid22": true
+  },
+  "sources": [
+    {
+      "path": "02-智能车\\第1篇-系统架构与感知.md",
+      "buildSha256": "c08c6973a2d2611b2315545cf979673b2cce9611aefd78a80fdc517c2840a0f6",
+      "actualSha256": "c08c6973a2d2611b2315545cf979673b2cce9611aefd78a80fdc517c2840a0f6",
+      "fresh": true
+    },
+    {
+      "path": "02-智能车\\第2篇-嵌入式采样与执行机构.md",
+      "buildSha256": "a4f8f1cf6fb048e0103952e91afea236ca3100de4d1e5c5258e6f6c927dfc65f",
+      "actualSha256": "a4f8f1cf6fb048e0103952e91afea236ca3100de4d1e5c5258e6f6c927dfc65f",
+      "fresh": true
+    },
+    {
+      "path": "02-智能车\\第3篇-PID控制与系统联调.md",
+      "buildSha256": "9751a58718d0c500fa8838220b89344ea156fa1ff2a3b159a19c9ab54ccbce90",
+      "actualSha256": "9751a58718d0c500fa8838220b89344ea156fa1ff2a3b159a19c9ab54ccbce90",
+      "fresh": true
+    },
+    {
+      "path": "02-智能车\\第4篇-显示与人机交互.md",
+      "buildSha256": "d08a64b8e074ae5c5e4407b62dd87cbec2941df6a358659d3d0b9161f3f72883",
+      "actualSha256": "d08a64b8e074ae5c5e4407b62dd87cbec2941df6a358659d3d0b9161f3f72883",
+      "fresh": true
+    },
+    {
+      "path": "02-智能车\\第5篇-通信与视觉协同.md",
+      "buildSha256": "42e17408e4f58154d6e7dcf0cc1b2a6ac18fae726ca30e58a55d67ec87e716e3",
+      "actualSha256": "42e17408e4f58154d6e7dcf0cc1b2a6ac18fae726ca30e58a55d67ec87e716e3",
+      "fresh": true
+    },
+    {
+      "path": "02-智能车\\第6篇-整车集成与验证.md",
+      "buildSha256": "fa2b32bd25883451950d416a9c1a3adca099ff203a2175470bbc0c6e39076e0f",
+      "actualSha256": "fa2b32bd25883451950d416a9c1a3adca099ff203a2175470bbc0c6e39076e0f",
+      "fresh": true
+    },
+    {
+      "path": "02-智能车\\编写与验证记录.md",
+      "buildSha256": "dc5fe788aa30f240fabb0e087e70ef9eb54fab86ff07e7c0eec857b5e5ab9695",
+      "actualSha256": "dc5fe788aa30f240fabb0e087e70ef9eb54fab86ff07e7c0eec857b5e5ab9695",
+      "fresh": true
+    }
+  ],
+  "passed": true
+}
