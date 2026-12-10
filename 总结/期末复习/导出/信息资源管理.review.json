@@ -1,0 +1,59 @@
+{
+  "subject": "信息资源管理",
+  "passed": true,
+  "pages": 79,
+  "formulas": 15,
+  "answerSpaces": 40,
+  "chapters": 7,
+  "source": "E:\\dsh结算\\study\\总结\\期末复习\\源稿\\信息资源管理.md",
+  "sourceSha256": "e51b1350e9d80b48b4bb59718dece8ae5ebefb1ce542e1104834a19f87b4a864",
+  "buildSource": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\信息资源管理\\信息资源管理.md",
+  "buildSourceSha256": "efb78ff0a6c3d5652281445c1b97eb64526b8d09122790281580a4af8d89bc9e",
+  "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\信息资源管理.pdf",
+  "pdfSha256": "9c17a205d5dc3830216ebc5ce5e02fe5a2755fa998823b4b3a6eedde11e18e97",
+  "tocEntries": 75,
+  "bookmarks": 98,
+  "externalLinks": 0,
+  "internalLinks": 72,
+  "sectionGeometry": {
+    "sections": [
+      {
+        "pageWidthMm": 210.01,
+        "rightMarginMm": 17.0,
+        "usableWidthMm": 176.0
+      }
+    ],
+    "normalRightIndentMm": 53.99,
+    "headingAndTocRightIndentMm": {
+      "Heading 1": 53.0,
+      "Heading 2": 53.0,
+      "Heading 3": 53.0,
+      "TOC 11": 53.0,
+      "TOC 21": 53.0,
+      "TOC 31": 53.0
+    },
+    "effectiveNormalRightBlankMmAfterSafety": 69.99
+  },
+  "checks": {
+    "originalSourceHash": true,
+    "singleSource": true,
+    "sourceHash": true,
+    "pdfBytes": true,
+    "baseVerifier": true,
+    "pageCount": true,
+    "formulaCount": true,
+    "answerSpaces": true,
+    "noAnswers": true,
+    "tocAndBookmarks": true,
+    "rasterNoErrors": true,
+    "noTextOverflow": true,
+    "noRightMarginOverflow": true,
+    "noTinyShortPage": true,
+    "rightIndent53Mm": true,
+    "effectiveRightBlankAtLeast53Mm": true,
+    "docxReadable": true,
+    "allNineSourcesListed": true
+  },
+  "verifierErrors": [],
+  "verifierWarnings": []
+}
