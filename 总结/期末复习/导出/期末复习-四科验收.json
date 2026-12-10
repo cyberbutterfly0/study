@@ -1,0 +1,392 @@
+{
+  "passed": true,
+  "books": [
+    {
+      "subject": "计算机网络",
+      "passed": true,
+      "pages": 43,
+      "formulas": 72,
+      "answerSpaces": 15,
+      "expectedAnswerSpaces": 15,
+      "source": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\计算机网络\\计算机网络.md",
+      "sourceSha256": "62fe8966c9cb0533c2a001ddd2a82e3bc1925ac9f79de855bfa84e0813130bcd",
+      "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\计算机网络.pdf",
+      "pdfSha256": "90f0ceb3e90e1a0a69f49d58358e2665fd0172fc2971caffd45e2f0b3ed42a24",
+      "tocEntries": 58,
+      "bookmarks": 55,
+      "externalLinks": 0,
+      "internalLinks": 56,
+      "sectionGeometry": {
+        "sections": [
+          {
+            "pageWidthMm": 210.01,
+            "rightMarginMm": 17.0,
+            "usableWidthMm": 176.0
+          }
+        ],
+        "normalRightIndentMm": 53.99,
+        "headingAndTocRightIndentMm": {
+          "Heading 1": 53.0,
+          "Heading 2": 53.0,
+          "Heading 3": 53.0,
+          "TOC 11": 53.0,
+          "TOC 21": 53.0,
+          "TOC 31": 53.0
+        },
+        "effectiveNormalRightBlankMmAfterSafety": 69.99
+      },
+      "checks": {
+        "singleSource": true,
+        "sourceHash": true,
+        "pdfBytes": true,
+        "baseVerifier": true,
+        "pageCount": true,
+        "formulaCount": true,
+        "answerSpaces": true,
+        "noAnswers": true,
+        "tocAndBookmarks": true,
+        "rasterNoErrors": true,
+        "noTextOverflow": true,
+        "noRightMarginOverflow": true,
+        "noTinyShortPage": true,
+        "rightIndent53Mm": true,
+        "effectiveRightBlankAtLeast53Mm": true,
+        "docxReadable": true
+      },
+      "verifierErrors": [],
+      "verifierWarnings": []
+    },
+    {
+      "subject": "离散数学",
+      "passed": true,
+      "pages": 50,
+      "formulas": 762,
+      "answerSpaces": 70,
+      "expectedAnswerSpaces": 70,
+      "source": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\离散数学\\离散数学.md",
+      "sourceSha256": "711bd39e26aa619b84edb9c0f2afbe08cc9e8c7cc04e6a1a0848f30a01d53d1c",
+      "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\离散数学.pdf",
+      "pdfSha256": "04ae93bda23a965686393d0e02af379d26112599a72c605ce167853b5e11b70e",
+      "tocEntries": 25,
+      "bookmarks": 131,
+      "externalLinks": 0,
+      "internalLinks": 23,
+      "sectionGeometry": {
+        "sections": [
+          {
+            "pageWidthMm": 210.01,
+            "rightMarginMm": 17.0,
+            "usableWidthMm": 176.0
+          }
+        ],
+        "normalRightIndentMm": 53.99,
+        "headingAndTocRightIndentMm": {
+          "Heading 1": 53.0,
+          "Heading 2": 53.0,
+          "Heading 3": 53.0,
+          "TOC 11": 53.0,
+          "TOC 21": 53.0,
+          "TOC 31": 53.0
+        },
+        "effectiveNormalRightBlankMmAfterSafety": 69.99
+      },
+      "checks": {
+        "singleSource": true,
+        "sourceHash": true,
+        "pdfBytes": true,
+        "baseVerifier": true,
+        "pageCount": true,
+        "formulaCount": true,
+        "answerSpaces": true,
+        "noAnswers": true,
+        "tocAndBookmarks": true,
+        "rasterNoErrors": true,
+        "noTextOverflow": true,
+        "noRightMarginOverflow": true,
+        "noTinyShortPage": true,
+        "rightIndent53Mm": true,
+        "effectiveRightBlankAtLeast53Mm": true,
+        "docxReadable": true
+      },
+      "verifierErrors": [],
+      "verifierWarnings": []
+    },
+    {
+      "subject": "概率论与数理统计",
+      "passed": true,
+      "pages": 43,
+      "formulas": 718,
+      "answerSpaces": 18,
+      "expectedAnswerSpaces": 18,
+      "source": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\概率论与数理统计\\概率论与数理统计.md",
+      "sourceSha256": "ee3bfae6dbccbac309789f6d409e6eba9f51b9f1558c109223ef41dd93a73203",
+      "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\概率论与数理统计.pdf",
+      "pdfSha256": "1237451d2568ae4060eebb5fb32fd5c2827e61d318a088648cd63c40bdb041bb",
+      "tocEntries": 64,
+      "bookmarks": 61,
+      "externalLinks": 0,
+      "internalLinks": 61,
+      "sectionGeometry": {
+        "sections": [
+          {
+            "pageWidthMm": 210.01,
+            "rightMarginMm": 17.0,
+            "usableWidthMm": 176.0
+          }
+        ],
+        "normalRightIndentMm": 53.99,
+        "headingAndTocRightIndentMm": {
+          "Heading 1": 53.0,
+          "Heading 2": 53.0,
+          "Heading 3": 53.0,
+          "TOC 11": 53.0,
+          "TOC 21": 53.0,
+          "TOC 31": 53.0
+        },
+        "effectiveNormalRightBlankMmAfterSafety": 69.99
+      },
+      "checks": {
+        "singleSource": true,
+        "sourceHash": true,
+        "pdfBytes": true,
+        "baseVerifier": true,
+        "pageCount": true,
+        "formulaCount": true,
+        "answerSpaces": true,
+        "noAnswers": true,
+        "tocAndBookmarks": true,
+        "rasterNoErrors": true,
+        "noTextOverflow": true,
+        "noRightMarginOverflow": true,
+        "noTinyShortPage": true,
+        "rightIndent53Mm": true,
+        "effectiveRightBlankAtLeast53Mm": true,
+        "docxReadable": true
+      },
+      "verifierErrors": [],
+      "verifierWarnings": []
+    },
+    {
+      "subject": "管理信息系统",
+      "passed": true,
+      "pages": 39,
+      "formulas": 0,
+      "answerSpaces": 67,
+      "expectedAnswerSpaces": 67,
+      "source": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\管理信息系统\\管理信息系统.md",
+      "sourceSha256": "1927819db15ca4c5dbc0e941f52c7e5a82925bccb8c6af7427ad887fc040d577",
+      "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\管理信息系统.pdf",
+      "pdfSha256": "766d1cc294b8aa76b41a30dec5f54d3299c8f3c2a2d0e92827ea7b767ede98c3",
+      "tocEntries": 48,
+      "bookmarks": 45,
+      "externalLinks": 0,
+      "internalLinks": 46,
+      "sectionGeometry": {
+        "sections": [
+          {
+            "pageWidthMm": 210.01,
+            "rightMarginMm": 17.0,
+            "usableWidthMm": 176.0
+          }
+        ],
+        "normalRightIndentMm": 53.99,
+        "headingAndTocRightIndentMm": {
+          "Heading 1": 53.0,
+          "Heading 2": 53.0,
+          "Heading 3": 53.0,
+          "TOC 11": 53.0,
+          "TOC 21": 53.0,
+          "TOC 31": 53.0
+        },
+        "effectiveNormalRightBlankMmAfterSafety": 69.99
+      },
+      "checks": {
+        "singleSource": true,
+        "sourceHash": true,
+        "pdfBytes": true,
+        "baseVerifier": true,
+        "pageCount": true,
+        "formulaCount": true,
+        "answerSpaces": true,
+        "noAnswers": true,
+        "tocAndBookmarks": true,
+        "rasterNoErrors": true,
+        "noTextOverflow": true,
+        "noRightMarginOverflow": true,
+        "noTinyShortPage": true,
+        "rightIndent53Mm": true,
+        "effectiveRightBlankAtLeast53Mm": true,
+        "docxReadable": true
+      },
+      "verifierErrors": [],
+      "verifierWarnings": []
+    }
+  ],
+  "totals": {
+    "pages": 175,
+    "formulas": 1552,
+    "answerSpaces": 170
+  },
+  "sourceAudit": {
+    "parts": [
+      {
+        "source": "E:\\dsh结算\\study\\总结\\期末复习\\源稿\\计算机网络.md",
+        "sha256": "9919b64d601a102efb14c97b6323a593648e4f4e004149389d23634cf51639de",
+        "part": "第一编  计算机网络",
+        "scope": "第1—6章",
+        "boundary": "按现有课件重构；章末概念自检不提供答案"
+      },
+      {
+        "source": "E:\\dsh结算\\study\\总结\\期末复习\\源稿\\离散数学.md",
+        "sha256": "414bd64dc8a65ac398c56e89fa3eb3983a9e782f52a5c8016151447973654e00",
+        "part": "第二编  离散数学",
+        "scope": "第1、3、5章",
+        "boundary": "练习转述或改编自现有课件；缺章不补写"
+      },
+      {
+        "source": "E:\\dsh结算\\study\\总结\\期末复习\\源稿\\概率论与数理统计.md",
+        "sha256": "5a264dcf4135ffde571fb03f9a0b65250bca40e2c9091e27a91d034f83df8458",
+        "part": "第三编  概率论与数理统计",
+        "scope": "第1—8章复习范围",
+        "boundary": "按2017/2019资料整理，范围以任课教师最新通知为准"
+      },
+      {
+        "source": "E:\\dsh结算\\study\\总结\\期末复习\\源稿\\管理信息系统.md",
+        "sha256": "be55fe0e9a0687791792c11e65510ffa32108b103f745dcfbba20ecc1f27db8f",
+        "part": "第四编  管理信息系统",
+        "scope": "第1—5章",
+        "boundary": "旧题库整理，不作为新版教材配套资料或教师范围证明"
+      }
+    ],
+    "blank_counts": {
+      "计算机网络.md": 15,
+      "离散数学.md": 70,
+      "概率论与数理统计.md": 18,
+      "管理信息系统.md": 67
+    },
+    "formula_counts": {
+      "frac": 60,
+      "times": 26,
+      "cdot": 14,
+      "sum": 36,
+      "tau": 3,
+      "text": 17,
+      "qquad": 42,
+      "operatorname": 26,
+      "gt": 43,
+      "lt": 55,
+      "neg": 58,
+      "land": 80,
+      "lor": 58,
+      "to": 83,
+      "leftrightarrow": 13,
+      "Leftrightarrow": 15,
+      "quad": 12,
+      "ldots": 28,
+      "cdots": 12,
+      "Rightarrow": 24,
+      "mid": 40,
+      "mathbb": 31,
+      "in": 43,
+      "subseteq": 22,
+      "forall": 3,
+      "subset": 4,
+      "ne": 10,
+      "varnothing": 17,
+      "cup": 49,
+      "cap": 18,
+      "notin": 3,
+      "oplus": 2,
+      "langle": 52,
+      "rangle": 52,
+      "nsubseteq": 1,
+      "exists": 3,
+      "circ": 28,
+      "sim": 39,
+      "pi": 8,
+      "bigcup": 2,
+      "equiv": 1,
+      "pmod": 1,
+      "preceq": 7,
+      "prec": 10,
+      "ln": 3,
+      "lfloor": 2,
+      "rfloor": 2,
+      "aleph": 2,
+      "not": 1,
+      "Delta": 3,
+      "delta": 3,
+      "le": 34,
+      "Gamma": 1,
+      "kappa": 3,
+      "lambda": 28,
+      "ge": 28,
+      "mu": 67,
+      "sigma": 87,
+      "alpha": 67,
+      "Omega": 7,
+      "overline": 62,
+      "begin": 4,
+      "end": 4,
+      "infty": 32,
+      "int": 11,
+      "mathrm": 21,
+      "binom": 1,
+      "dfrac": 10,
+      "sqrt": 27,
+      "exp": 1,
+      "left": 13,
+      "right": 13,
+      "theta": 54,
+      "Longrightarrow": 1,
+      "Phi": 17,
+      "iint": 4,
+      "max": 4,
+      "min": 2,
+      "backslash": 1,
+      "pm": 7,
+      "rho": 6,
+      "Longleftrightarrow": 4,
+      "varepsilon": 11,
+      "xrightarrow": 1,
+      "dot": 3,
+      "approx": 1,
+      "lim": 1,
+      "chi": 29,
+      "widehat": 20,
+      "prod": 2,
+      "arg": 1,
+      "Theta": 1,
+      "ell": 1,
+      "bar": 2,
+      "beta": 3,
+      "lvert": 1,
+      "rvert": 1
+    },
+    "separateFiles": [
+      {
+        "subject": "计算机网络",
+        "path": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\计算机网络\\计算机网络.md",
+        "sha256": "62fe8966c9cb0533c2a001ddd2a82e3bc1925ac9f79de855bfa84e0813130bcd"
+      },
+      {
+        "subject": "离散数学",
+        "path": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\离散数学\\离散数学.md",
+        "sha256": "711bd39e26aa619b84edb9c0f2afbe08cc9e8c7cc04e6a1a0848f30a01d53d1c"
+      },
+      {
+        "subject": "概率论与数理统计",
+        "path": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\概率论与数理统计\\概率论与数理统计.md",
+        "sha256": "ee3bfae6dbccbac309789f6d409e6eba9f51b9f1558c109223ef41dd93a73203"
+      },
+      {
+        "subject": "管理信息系统",
+        "path": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\管理信息系统\\管理信息系统.md",
+        "sha256": "1927819db15ca4c5dbc0e941f52c7e5a82925bccb8c6af7427ad887fc040d577"
+      }
+    ],
+    "formulas": 1552,
+    "answer_spaces": 170,
+    "raw_answer_headings": []
+  }
+}

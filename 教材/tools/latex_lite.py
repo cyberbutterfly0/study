@@ -16,7 +16,8 @@ GREEK = {
     "alpha": "α", "beta": "β", "gamma": "γ", "delta": "δ", "epsilon": "ε", "eta": "η",
     "theta": "θ", "lambda": "λ", "mu": "μ", "nu": "ν", "pi": "π",
     "rho": "ρ", "sigma": "σ", "tau": "τ", "phi": "φ", "psi": "ψ",
-    "omega": "ω", "Delta": "Δ", "Theta": "Θ", "Lambda": "Λ", "Pi": "Π",
+    "omega": "ω", "chi": "χ", "kappa": "κ", "ell": "ℓ", "varepsilon": "ε",
+    "Delta": "Δ", "Theta": "Θ", "Lambda": "Λ", "Pi": "Π", "Gamma": "Γ",
     "Sigma": "Σ", "Phi": "Φ", "Psi": "Ψ", "Omega": "Ω",
 }
 SYMBOLS = {
@@ -26,7 +27,15 @@ SYMBOLS = {
     "sum": "∑", "prod": "∏", "int": "∫", "partial": "∂", "nabla": "∇",
     "to": "→", "rightarrow": "→", "leftarrow": "←", "mapsto": "↦",
     "in": "∈", "notin": "∉", "subset": "⊂", "subseteq": "⊆",
-    "cup": "∪", "cap": "∩", "forall": "∀", "exists": "∃",
+    "cup": "∪", "cap": "∩", "bigcup": "⋃", "forall": "∀", "exists": "∃",
+    "varnothing": "∅", "emptyset": "∅", "mid": "∣", "nmid": "∤", "lvert": "|", "rvert": "|", "lt": "<", "gt": ">",
+    "ldots": "…", "cdots": "⋯", "dots": "…", "iint": "∬", "iiint": "∭",
+    "neg": "¬", "land": "∧", "lor": "∨", "oplus": "⊕", "otimes": "⊗",
+    "leftrightarrow": "↔", "Leftrightarrow": "⇔", "Rightarrow": "⇒",
+    "Longrightarrow": "⟹", "Longleftrightarrow": "⟺", "circ": "∘",
+    "langle": "⟨", "rangle": "⟩", "prec": "≺", "preceq": "⪯",
+    "lfloor": "⌊", "rfloor": "⌋", "lceil": "⌈", "rceil": "⌉",
+    "aleph": "ℵ", "nsubseteq": "⊈", "equiv": "≡", "backslash": "\\",
 }
 SPACES = {"quad": "  ", "qquad": "    ", ",": " ", ";": " ", ":": " ", " ": " ", "\\": "\n"}
 
@@ -62,6 +71,10 @@ class Parser:
                 self.i += 1
                 out.extend(self.parse("}"))
                 continue
+            if char == "&":
+                self.i += 1
+                _merge(out, "  ", upright=True)
+                continue
             if char in "_^":
                 self.i += 1
                 script = "sub" if char == "_" else "sup"
@@ -96,7 +109,7 @@ class Parser:
 
     def command(self) -> list[MathRun]:
         start = self.i
-        while self.i < len(self.source) and self.source[self.i] == "\\":
+        if self.i < len(self.source) and self.source[self.i] == "\\":
             self.i += 1
         if self.i >= len(self.source):
             raise LatexError("公式末尾有多余反斜线")
@@ -109,23 +122,50 @@ class Parser:
             self.i += 1
         if name in {"left", "right", "displaystyle", "limits"}:
             return []
-        if name in {"mathrm", "operatorname", "text", "mathbf", "boldsymbol"}:
+        if name in {"mathrm", "operatorname", "text", "mathbf", "boldsymbol", "mathbb", "mathcal", "mathsf"}:
             value = self.atom()
             return [(text, script, True) for text, script, _ in value]
-        if name == "frac":
+        if name in {"frac", "dfrac", "tfrac"}:
             numerator = self.atom()
             denominator = self.atom()
             return [("(", None, False), *numerator, (")/(", None, False), *denominator, (")", None, False)]
-        if name in {"hat", "dot", "bar", "vec"}:
+        if name == "sqrt":
             value = self.atom()
-            mark = {"hat": "\u0302", "dot": "\u0307", "bar": "\u0304", "vec": "\u20d7"}[name]
+            return [("√(", None, False), *value, (")", None, False)]
+        if name == "binom":
+            top = self.atom()
+            bottom = self.atom()
+            return [("C(", None, True), *top, (",", None, True), *bottom, (")", None, True)]
+        if name == "xrightarrow":
+            value = self.atom()
+            return [("→", None, False), *[(text, "sup", upright) for text, _, upright in value]]
+        if name in {"hat", "widehat", "dot", "bar", "overline", "vec"}:
+            value = self.atom()
+            mark = {"hat": "\u0302", "widehat": "\u0302", "dot": "\u0307", "bar": "\u0304", "overline": "\u0304", "vec": "\u20d7"}[name]
             if not value:
                 raise LatexError(f"\\{name} 缺少参数")
+            if name == "overline":
+                return [("".join(char + mark if not char.isspace() else char for char in text), script, upright) for text, script, upright in value]
             text, script, upright = value[-1]
             value[-1] = (text + mark, script, upright)
             return value
-        if name == "bmod":
-            return [(" mod ", None, True)]
+        if name in {"bmod", "pmod"}:
+            value = [] if name == "bmod" else self.atom()
+            return [(" mod ", None, True), *value] if name == "bmod" else [(" (mod ", None, True), *value, (")", None, True)]
+        if name == "not":
+            value = self.atom()
+            if not value:
+                raise LatexError("\\not 缺少参数")
+            text, script, upright = value[-1]
+            value[-1] = (text + "\u0338", script, upright)
+            return value
+        if name in {"begin", "end"}:
+            environment = "".join(text for text, _, _ in self.atom())
+            if environment not in {"aligned", "cases"}:
+                raise LatexError(f"不支持的公式环境：{environment}")
+            return [("⎧", None, False)] if name == "begin" and environment == "cases" else []
+        if name in {"min", "max", "ln", "log", "exp", "arg", "lim", "sup", "inf", "sin", "cos", "tan"}:
+            return [(name, None, True)]
         if name in SYMBOLS:
             return [(SYMBOLS[name], None, False)]
         if name in SPACES:

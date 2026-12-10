@@ -418,7 +418,17 @@ function renderMarkdown(md, ctx = {}) {
   return { html, title, headings };
 }
 
+// PDF 专用源稿、单源构建副本和版式样张不进入手机阅读库：
+// 源稿含 PDF 作答标记与完整 LaTeX，构建副本又与源稿重复；应用只收更新记录。
+const APP_EXCLUDE_SUBTREES = new Set([
+  '期末复习/源稿',
+  '期末复习/分科构建源稿',
+  '期末复习/样张',
+]);
+
 async function walk(dir, out = []) {
+  const relDir = path.relative(SRC_DIR, dir).split(path.sep).join('/');
+  if (APP_EXCLUDE_SUBTREES.has(relDir)) return out;
   let entries;
   try {
     entries = await readdir(dir, { withFileTypes: true });

@@ -89,7 +89,17 @@ def verify_pdf(pdf_path: str | Path, report_path: str | Path, expected: dict[str
     body_start = None
     if first_heading:
         normalized_heading = _normalize(first_heading)
-        body_start = next((i for i, text in enumerate(page_texts) if i != toc_index and normalized_heading in _normalize(text)), None)
+        # The cover also contains the book title, and a multi-page TOC repeats
+        # the first heading with dot leaders. Start after the TOC and skip
+        # leader-only pages so all front-matter pages are excluded from the
+        # body right-margin check.
+        search_start = toc_index + 1 if toc_index is not None else 1
+        body_start = next((i for i, text in enumerate(page_texts)
+                           if i >= search_start and normalized_heading in _normalize(text)
+                           and not re.search(r"\.{3,}", text)), None)
+        if body_start is None:
+            body_start = next((i for i, text in enumerate(page_texts)
+                               if i >= search_start and normalized_heading in _normalize(text)), None)
     toc_text = ""
     toc_entries = 0
     if toc_index is None:
@@ -130,7 +140,7 @@ def verify_pdf(pdf_path: str | Path, report_path: str | Path, expected: dict[str
     formula_leaks = bool(re.search(r"\\{1,4}(?:\(|\)|\[|\]|frac|mathrm|operatorname|Delta|alpha|omega|theta|pi|times)", all_text))
     if formula_count and formula_leaks:
         errors.append("PDF 疑似残留 LaTeX 公式定界符或命令")
-    if formula_count and not re.search(r"[α-ωΑ-Ω×≈∑∫]", all_text):
+    if formula_count and not re.search(r"[α-ωΑ-Ω×≈∑∫≤≥≠→]", all_text):
         errors.append("源文含公式，但 PDF 未提取到预期数学符号")
 
     page_number_pages = []

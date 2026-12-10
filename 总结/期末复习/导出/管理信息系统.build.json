@@ -1,0 +1,730 @@
+{
+  "book": "管理信息系统",
+  "ident": "custom",
+  "docx": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\管理信息系统.docx",
+  "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\管理信息系统.pdf",
+  "expected": {
+    "title": "管理信息系统",
+    "version": "v1.0",
+    "source_date": "2026-12-10",
+    "headings": [
+      {
+        "level": 1,
+        "text": "管理信息系统",
+        "anchor": "h_______",
+        "source": "管理信息系统.md",
+        "line": 1
+      },
+      {
+        "level": 2,
+        "text": "第一章 信息系统和管理",
+        "anchor": "h____-_______",
+        "source": "管理信息系统.md",
+        "line": 9
+      },
+      {
+        "level": 3,
+        "text": "1.1 数据、信息与知识",
+        "anchor": "h_11-________",
+        "source": "管理信息系统.md",
+        "line": 11
+      },
+      {
+        "level": 3,
+        "text": "1.2 信息的属性与分类",
+        "anchor": "h_12-________",
+        "source": "管理信息系统.md",
+        "line": 23
+      },
+      {
+        "level": 3,
+        "text": "1.3 系统、信息系统与管理",
+        "anchor": "h_13-__________",
+        "source": "管理信息系统.md",
+        "line": 35
+      },
+      {
+        "level": 3,
+        "text": "1.4 管理层次、信息与决策",
+        "anchor": "h_14-__________",
+        "source": "管理信息系统.md",
+        "line": 43
+      },
+      {
+        "level": 3,
+        "text": "1.5 信息化与信息系统的应用",
+        "anchor": "h_15-___________",
+        "source": "管理信息系统.md",
+        "line": 53
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h_____",
+        "source": "管理信息系统.md",
+        "line": 59
+      },
+      {
+        "level": 2,
+        "text": "第二章 管理信息系统概论",
+        "anchor": "h____-________",
+        "source": "管理信息系统.md",
+        "line": 111
+      },
+      {
+        "level": 3,
+        "text": "2.1 管理信息系统的概念与组成",
+        "anchor": "h_21-____________",
+        "source": "管理信息系统.md",
+        "line": 116
+      },
+      {
+        "level": 3,
+        "text": "2.2 特点、功能与评价标准",
+        "anchor": "h_22-__________",
+        "source": "管理信息系统.md",
+        "line": 129
+      },
+      {
+        "level": 3,
+        "text": "2.3 金字塔结构与管理职能",
+        "anchor": "h_23-__________",
+        "source": "管理信息系统.md",
+        "line": 141
+      },
+      {
+        "level": 3,
+        "text": "2.4 应用环境与建设要求",
+        "anchor": "h_24-_________",
+        "source": "管理信息系统.md",
+        "line": 149
+      },
+      {
+        "level": 3,
+        "text": "2.5 MRP（物料需求计划）、MRPⅡ（制造资源计划）与 ERP（企业资源计划）的演进",
+        "anchor": "h_25-mrp_________mrp__________-erp____",
+        "source": "管理信息系统.md",
+        "line": 155
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h______e523a47",
+        "source": "管理信息系统.md",
+        "line": 169
+      },
+      {
+        "level": 2,
+        "text": "第三章 管理信息系统的技术基础",
+        "anchor": "h____-___________",
+        "source": "管理信息系统.md",
+        "line": 245
+      },
+      {
+        "level": 3,
+        "text": "3.1 数据处理与数据组织层次",
+        "anchor": "h_31-___________",
+        "source": "管理信息系统.md",
+        "line": 250
+      },
+      {
+        "level": 3,
+        "text": "3.2 文件组织与索引",
+        "anchor": "h_32-_______",
+        "source": "管理信息系统.md",
+        "line": 262
+      },
+      {
+        "level": 3,
+        "text": "3.3 数据库系统与数据模型",
+        "anchor": "h_33-__________",
+        "source": "管理信息系统.md",
+        "line": 272
+      },
+      {
+        "level": 3,
+        "text": "3.4 关系数据库、规范化与数据独立性",
+        "anchor": "h_34-_______________",
+        "source": "管理信息系统.md",
+        "line": 280
+      },
+      {
+        "level": 3,
+        "text": "3.5 数据库设计与管理控制",
+        "anchor": "h_35-__________",
+        "source": "管理信息系统.md",
+        "line": 294
+      },
+      {
+        "level": 3,
+        "text": "3.6 数据通信与计算机网络基础",
+        "anchor": "h_36-____________",
+        "source": "管理信息系统.md",
+        "line": 305
+      },
+      {
+        "level": 3,
+        "text": "历史题处理",
+        "anchor": "h______",
+        "source": "管理信息系统.md",
+        "line": 315
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h______901e121",
+        "source": "管理信息系统.md",
+        "line": 319
+      },
+      {
+        "level": 2,
+        "text": "第四章 管理信息系统的战略规划和开发方法",
+        "anchor": "h____-________________",
+        "source": "管理信息系统.md",
+        "line": 439
+      },
+      {
+        "level": 3,
+        "text": "4.1 战略规划的地位与内容",
+        "anchor": "h_41-__________",
+        "source": "管理信息系统.md",
+        "line": 444
+      },
+      {
+        "level": 3,
+        "text": "4.2 诺兰阶段模型",
+        "anchor": "h_42-______",
+        "source": "管理信息系统.md",
+        "line": 450
+      },
+      {
+        "level": 3,
+        "text": "4.3 企业系统规划法与业务过程",
+        "anchor": "h_43-____________",
+        "source": "管理信息系统.md",
+        "line": 463
+      },
+      {
+        "level": 3,
+        "text": "4.4 U/C矩阵（使用/创建矩阵）与子系统划分",
+        "anchor": "h_44-uc________________",
+        "source": "管理信息系统.md",
+        "line": 471
+      },
+      {
+        "level": 3,
+        "text": "4.5 自上而下与自下而上策略",
+        "anchor": "h_45-___________",
+        "source": "管理信息系统.md",
+        "line": 490
+      },
+      {
+        "level": 3,
+        "text": "4.6 结构化方法与原型法",
+        "anchor": "h_46-_________",
+        "source": "管理信息系统.md",
+        "line": 496
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h______f54617d",
+        "source": "管理信息系统.md",
+        "line": 506
+      },
+      {
+        "level": 2,
+        "text": "第五章 管理信息系统的系统分析",
+        "anchor": "h____-____________dc12d5f",
+        "source": "管理信息系统.md",
+        "line": 578
+      },
+      {
+        "level": 3,
+        "text": "5.1 系统分析的目标与任务",
+        "anchor": "h_51-__________",
+        "source": "管理信息系统.md",
+        "line": 583
+      },
+      {
+        "level": 3,
+        "text": "5.2 可行性分析与详细调查",
+        "anchor": "h_52-__________",
+        "source": "管理信息系统.md",
+        "line": 593
+      },
+      {
+        "level": 3,
+        "text": "5.3 管理业务流程图与表格分配图",
+        "anchor": "h_53-_____________",
+        "source": "管理信息系统.md",
+        "line": 603
+      },
+      {
+        "level": 3,
+        "text": "5.4 数据流程图的作用与四种元素",
+        "anchor": "h_54-_____________",
+        "source": "管理信息系统.md",
+        "line": 611
+      },
+      {
+        "level": 3,
+        "text": "5.5 自顶向下分解与常见错误",
+        "anchor": "h_55-___________",
+        "source": "管理信息系统.md",
+        "line": 626
+      },
+      {
+        "level": 3,
+        "text": "5.6 数据字典",
+        "anchor": "h_56-____",
+        "source": "管理信息系统.md",
+        "line": 643
+      },
+      {
+        "level": 3,
+        "text": "5.7 数据特性、处理方式与处理逻辑",
+        "anchor": "h_57-______________",
+        "source": "管理信息系统.md",
+        "line": 658
+      },
+      {
+        "level": 3,
+        "text": "5.8 新系统逻辑方案与系统分析报告",
+        "anchor": "h_58-______________",
+        "source": "管理信息系统.md",
+        "line": 674
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h______52085d7",
+        "source": "管理信息系统.md",
+        "line": 680
+      },
+      {
+        "level": 2,
+        "text": "实际源文件与核对说明",
+        "anchor": "h___________",
+        "source": "管理信息系统.md",
+        "line": 764
+      },
+      {
+        "level": 3,
+        "text": "实际读取的提取文本",
+        "anchor": "h__________",
+        "source": "管理信息系统.md",
+        "line": 769
+      },
+      {
+        "level": 3,
+        "text": "对应的原始 DOC（文档）文件",
+        "anchor": "h______-doc______",
+        "source": "管理信息系统.md",
+        "line": 777
+      }
+    ],
+    "external_links": 0,
+    "formulas": 0,
+    "source_files": [
+      {
+        "path": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\管理信息系统\\管理信息系统.md",
+        "sha256": "1927819db15ca4c5dbc0e941f52c7e5a82925bccb8c6af7427ad887fc040d577"
+      }
+    ]
+  },
+  "render": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "管理信息系统",
+        "anchor": "h_______",
+        "source": "管理信息系统.md",
+        "line": 1
+      },
+      {
+        "level": 2,
+        "text": "第一章 信息系统和管理",
+        "anchor": "h____-_______",
+        "source": "管理信息系统.md",
+        "line": 9
+      },
+      {
+        "level": 3,
+        "text": "1.1 数据、信息与知识",
+        "anchor": "h_11-________",
+        "source": "管理信息系统.md",
+        "line": 11
+      },
+      {
+        "level": 3,
+        "text": "1.2 信息的属性与分类",
+        "anchor": "h_12-________",
+        "source": "管理信息系统.md",
+        "line": 23
+      },
+      {
+        "level": 3,
+        "text": "1.3 系统、信息系统与管理",
+        "anchor": "h_13-__________",
+        "source": "管理信息系统.md",
+        "line": 35
+      },
+      {
+        "level": 3,
+        "text": "1.4 管理层次、信息与决策",
+        "anchor": "h_14-__________",
+        "source": "管理信息系统.md",
+        "line": 43
+      },
+      {
+        "level": 3,
+        "text": "1.5 信息化与信息系统的应用",
+        "anchor": "h_15-___________",
+        "source": "管理信息系统.md",
+        "line": 53
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h_____",
+        "source": "管理信息系统.md",
+        "line": 59
+      },
+      {
+        "level": 2,
+        "text": "第二章 管理信息系统概论",
+        "anchor": "h____-________",
+        "source": "管理信息系统.md",
+        "line": 111
+      },
+      {
+        "level": 3,
+        "text": "2.1 管理信息系统的概念与组成",
+        "anchor": "h_21-____________",
+        "source": "管理信息系统.md",
+        "line": 116
+      },
+      {
+        "level": 3,
+        "text": "2.2 特点、功能与评价标准",
+        "anchor": "h_22-__________",
+        "source": "管理信息系统.md",
+        "line": 129
+      },
+      {
+        "level": 3,
+        "text": "2.3 金字塔结构与管理职能",
+        "anchor": "h_23-__________",
+        "source": "管理信息系统.md",
+        "line": 141
+      },
+      {
+        "level": 3,
+        "text": "2.4 应用环境与建设要求",
+        "anchor": "h_24-_________",
+        "source": "管理信息系统.md",
+        "line": 149
+      },
+      {
+        "level": 3,
+        "text": "2.5 MRP（物料需求计划）、MRPⅡ（制造资源计划）与 ERP（企业资源计划）的演进",
+        "anchor": "h_25-mrp_________mrp__________-erp____",
+        "source": "管理信息系统.md",
+        "line": 155
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h______e523a47",
+        "source": "管理信息系统.md",
+        "line": 169
+      },
+      {
+        "level": 2,
+        "text": "第三章 管理信息系统的技术基础",
+        "anchor": "h____-___________",
+        "source": "管理信息系统.md",
+        "line": 245
+      },
+      {
+        "level": 3,
+        "text": "3.1 数据处理与数据组织层次",
+        "anchor": "h_31-___________",
+        "source": "管理信息系统.md",
+        "line": 250
+      },
+      {
+        "level": 3,
+        "text": "3.2 文件组织与索引",
+        "anchor": "h_32-_______",
+        "source": "管理信息系统.md",
+        "line": 262
+      },
+      {
+        "level": 3,
+        "text": "3.3 数据库系统与数据模型",
+        "anchor": "h_33-__________",
+        "source": "管理信息系统.md",
+        "line": 272
+      },
+      {
+        "level": 3,
+        "text": "3.4 关系数据库、规范化与数据独立性",
+        "anchor": "h_34-_______________",
+        "source": "管理信息系统.md",
+        "line": 280
+      },
+      {
+        "level": 3,
+        "text": "3.5 数据库设计与管理控制",
+        "anchor": "h_35-__________",
+        "source": "管理信息系统.md",
+        "line": 294
+      },
+      {
+        "level": 3,
+        "text": "3.6 数据通信与计算机网络基础",
+        "anchor": "h_36-____________",
+        "source": "管理信息系统.md",
+        "line": 305
+      },
+      {
+        "level": 3,
+        "text": "历史题处理",
+        "anchor": "h______",
+        "source": "管理信息系统.md",
+        "line": 315
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h______901e121",
+        "source": "管理信息系统.md",
+        "line": 319
+      },
+      {
+        "level": 2,
+        "text": "第四章 管理信息系统的战略规划和开发方法",
+        "anchor": "h____-________________",
+        "source": "管理信息系统.md",
+        "line": 439
+      },
+      {
+        "level": 3,
+        "text": "4.1 战略规划的地位与内容",
+        "anchor": "h_41-__________",
+        "source": "管理信息系统.md",
+        "line": 444
+      },
+      {
+        "level": 3,
+        "text": "4.2 诺兰阶段模型",
+        "anchor": "h_42-______",
+        "source": "管理信息系统.md",
+        "line": 450
+      },
+      {
+        "level": 3,
+        "text": "4.3 企业系统规划法与业务过程",
+        "anchor": "h_43-____________",
+        "source": "管理信息系统.md",
+        "line": 463
+      },
+      {
+        "level": 3,
+        "text": "4.4 U/C矩阵（使用/创建矩阵）与子系统划分",
+        "anchor": "h_44-uc________________",
+        "source": "管理信息系统.md",
+        "line": 471
+      },
+      {
+        "level": 3,
+        "text": "4.5 自上而下与自下而上策略",
+        "anchor": "h_45-___________",
+        "source": "管理信息系统.md",
+        "line": 490
+      },
+      {
+        "level": 3,
+        "text": "4.6 结构化方法与原型法",
+        "anchor": "h_46-_________",
+        "source": "管理信息系统.md",
+        "line": 496
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h______f54617d",
+        "source": "管理信息系统.md",
+        "line": 506
+      },
+      {
+        "level": 2,
+        "text": "第五章 管理信息系统的系统分析",
+        "anchor": "h____-____________dc12d5f",
+        "source": "管理信息系统.md",
+        "line": 578
+      },
+      {
+        "level": 3,
+        "text": "5.1 系统分析的目标与任务",
+        "anchor": "h_51-__________",
+        "source": "管理信息系统.md",
+        "line": 583
+      },
+      {
+        "level": 3,
+        "text": "5.2 可行性分析与详细调查",
+        "anchor": "h_52-__________",
+        "source": "管理信息系统.md",
+        "line": 593
+      },
+      {
+        "level": 3,
+        "text": "5.3 管理业务流程图与表格分配图",
+        "anchor": "h_53-_____________",
+        "source": "管理信息系统.md",
+        "line": 603
+      },
+      {
+        "level": 3,
+        "text": "5.4 数据流程图的作用与四种元素",
+        "anchor": "h_54-_____________",
+        "source": "管理信息系统.md",
+        "line": 611
+      },
+      {
+        "level": 3,
+        "text": "5.5 自顶向下分解与常见错误",
+        "anchor": "h_55-___________",
+        "source": "管理信息系统.md",
+        "line": 626
+      },
+      {
+        "level": 3,
+        "text": "5.6 数据字典",
+        "anchor": "h_56-____",
+        "source": "管理信息系统.md",
+        "line": 643
+      },
+      {
+        "level": 3,
+        "text": "5.7 数据特性、处理方式与处理逻辑",
+        "anchor": "h_57-______________",
+        "source": "管理信息系统.md",
+        "line": 658
+      },
+      {
+        "level": 3,
+        "text": "5.8 新系统逻辑方案与系统分析报告",
+        "anchor": "h_58-______________",
+        "source": "管理信息系统.md",
+        "line": 674
+      },
+      {
+        "level": 3,
+        "text": "本章练习",
+        "anchor": "h______52085d7",
+        "source": "管理信息系统.md",
+        "line": 680
+      },
+      {
+        "level": 2,
+        "text": "实际源文件与核对说明",
+        "anchor": "h___________",
+        "source": "管理信息系统.md",
+        "line": 764
+      },
+      {
+        "level": 3,
+        "text": "实际读取的提取文本",
+        "anchor": "h__________",
+        "source": "管理信息系统.md",
+        "line": 769
+      },
+      {
+        "level": 3,
+        "text": "对应的原始 DOC（文档）文件",
+        "anchor": "h______-doc______",
+        "source": "管理信息系统.md",
+        "line": 777
+      }
+    ],
+    "warnings": [],
+    "mermaid": [],
+    "images": 0,
+    "tables": 2,
+    "code_blocks": 0,
+    "formulas": 0,
+    "external_links": 0
+  },
+  "word": {
+    "input": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\.build\\管理信息系统\\管理信息系统.building.docx",
+    "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\.build\\管理信息系统\\管理信息系统.raw.pdf",
+    "wordVersion": "16.0",
+    "pages": 39,
+    "tablesOfContents": [
+      {
+        "index": 1,
+        "paragraphs": 46,
+        "textCharacters": 779,
+        "includeHyperlinks": true
+      }
+    ],
+    "bookmarks": 45,
+    "hyperlinks": 45,
+    "pdfBytes": 991095,
+    "updatedFields": true,
+    "exported": true
+  },
+  "verificationReport": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\管理信息系统.verify.json",
+  "samplesDir": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\管理信息系统_抽样页",
+  "capabilities": {
+    "python": "C:\\Python314\\python.exe",
+    "pythonVersion": "3.14.7",
+    "dependencies": {
+      "python-docx": true,
+      "pypdf": true,
+      "Pillow": true
+    },
+    "wordProgID": true,
+    "powershell": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+    "mmdc": null,
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "nodeVersion": "v24.21.0",
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "mermaidRenderer": "built-in SVG subset + local Chrome/Edge PNG rasterizer",
+    "pymupdfAvailable": true,
+    "pymupdfProbes": [
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\样张\\页面对照\\_renderer\\lib",
+        "returncode": 0,
+        "detail": "2.2"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.runtime\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf-runtime",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      }
+    ]
+  },
+  "passed": true,
+  "errors": [],
+  "warnings": []
+}

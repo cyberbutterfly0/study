@@ -422,7 +422,8 @@ def parse_markdown(path: str | Path, text: str | None = None) -> Document:
             url, title = _link_destination(image.group(2))
             blocks.append(Block("image", image.group(1), title=title, url=url, line=start_line))
         else:
-            if re.search(r"</?[A-Za-z][^>]*>", value):
+            without_inline_code = re.sub(r"`[^`\n]*`", "", value)
+            if re.search(r"</?[A-Za-z][^>]*>", without_inline_code):
                 warnings.append(f"{path.name}:{start_line} 原始 HTML 不执行；仅按纯文本保留标签外内容。")
             blocks.append(Block("paragraph", value, line=start_line))
     return Document(path, metadata, blocks, references, warnings)

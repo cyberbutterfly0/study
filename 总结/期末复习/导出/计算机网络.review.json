@@ -1,0 +1,55 @@
+{
+  "subject": "计算机网络",
+  "passed": true,
+  "pages": 43,
+  "formulas": 72,
+  "answerSpaces": 15,
+  "expectedAnswerSpaces": 15,
+  "source": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\计算机网络\\计算机网络.md",
+  "sourceSha256": "62fe8966c9cb0533c2a001ddd2a82e3bc1925ac9f79de855bfa84e0813130bcd",
+  "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\计算机网络.pdf",
+  "pdfSha256": "90f0ceb3e90e1a0a69f49d58358e2665fd0172fc2971caffd45e2f0b3ed42a24",
+  "tocEntries": 58,
+  "bookmarks": 55,
+  "externalLinks": 0,
+  "internalLinks": 56,
+  "sectionGeometry": {
+    "sections": [
+      {
+        "pageWidthMm": 210.01,
+        "rightMarginMm": 17.0,
+        "usableWidthMm": 176.0
+      }
+    ],
+    "normalRightIndentMm": 53.99,
+    "headingAndTocRightIndentMm": {
+      "Heading 1": 53.0,
+      "Heading 2": 53.0,
+      "Heading 3": 53.0,
+      "TOC 11": 53.0,
+      "TOC 21": 53.0,
+      "TOC 31": 53.0
+    },
+    "effectiveNormalRightBlankMmAfterSafety": 69.99
+  },
+  "checks": {
+    "singleSource": true,
+    "sourceHash": true,
+    "pdfBytes": true,
+    "baseVerifier": true,
+    "pageCount": true,
+    "formulaCount": true,
+    "answerSpaces": true,
+    "noAnswers": true,
+    "tocAndBookmarks": true,
+    "rasterNoErrors": true,
+    "noTextOverflow": true,
+    "noRightMarginOverflow": true,
+    "noTinyShortPage": true,
+    "rightIndent53Mm": true,
+    "effectiveRightBlankAtLeast53Mm": true,
+    "docxReadable": true
+  },
+  "verifierErrors": [],
+  "verifierWarnings": []
+}

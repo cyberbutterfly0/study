@@ -1,0 +1,55 @@
+{
+  "subject": "离散数学",
+  "passed": true,
+  "pages": 50,
+  "formulas": 762,
+  "answerSpaces": 70,
+  "expectedAnswerSpaces": 70,
+  "source": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\离散数学\\离散数学.md",
+  "sourceSha256": "711bd39e26aa619b84edb9c0f2afbe08cc9e8c7cc04e6a1a0848f30a01d53d1c",
+  "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\离散数学.pdf",
+  "pdfSha256": "04ae93bda23a965686393d0e02af379d26112599a72c605ce167853b5e11b70e",
+  "tocEntries": 25,
+  "bookmarks": 131,
+  "externalLinks": 0,
+  "internalLinks": 23,
+  "sectionGeometry": {
+    "sections": [
+      {
+        "pageWidthMm": 210.01,
+        "rightMarginMm": 17.0,
+        "usableWidthMm": 176.0
+      }
+    ],
+    "normalRightIndentMm": 53.99,
+    "headingAndTocRightIndentMm": {
+      "Heading 1": 53.0,
+      "Heading 2": 53.0,
+      "Heading 3": 53.0,
+      "TOC 11": 53.0,
+      "TOC 21": 53.0,
+      "TOC 31": 53.0
+    },
+    "effectiveNormalRightBlankMmAfterSafety": 69.99
+  },
+  "checks": {
+    "singleSource": true,
+    "sourceHash": true,
+    "pdfBytes": true,
+    "baseVerifier": true,
+    "pageCount": true,
+    "formulaCount": true,
+    "answerSpaces": true,
+    "noAnswers": true,
+    "tocAndBookmarks": true,
+    "rasterNoErrors": true,
+    "noTextOverflow": true,
+    "noRightMarginOverflow": true,
+    "noTinyShortPage": true,
+    "rightIndent53Mm": true,
+    "effectiveRightBlankAtLeast53Mm": true,
+    "docxReadable": true
+  },
+  "verifierErrors": [],
+  "verifierWarnings": []
+}

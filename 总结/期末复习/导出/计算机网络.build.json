@@ -1,0 +1,870 @@
+{
+  "book": "计算机网络",
+  "ident": "custom",
+  "docx": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\计算机网络.docx",
+  "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\计算机网络.pdf",
+  "expected": {
+    "title": "计算机网络",
+    "version": "v1.0",
+    "source_date": "2026-12-10",
+    "headings": [
+      {
+        "level": 1,
+        "text": "计算机网络",
+        "anchor": "h______",
+        "source": "计算机网络.md",
+        "line": 1
+      },
+      {
+        "level": 2,
+        "text": "第1章 概述",
+        "anchor": "h__1_-__",
+        "source": "计算机网络.md",
+        "line": 7
+      },
+      {
+        "level": 3,
+        "text": "1.1 本章抓手：用“交换—性能—分层”串起全网",
+        "anchor": "h_11-____________________",
+        "source": "计算机网络.md",
+        "line": 9
+      },
+      {
+        "level": 3,
+        "text": "1.2 核心概念：互联网、组成、发展与类别",
+        "anchor": "h_12-_________________",
+        "source": "计算机网络.md",
+        "line": 17
+      },
+      {
+        "level": 3,
+        "text": "1.3 原理与流程：三种交换方式",
+        "anchor": "h_13-____________",
+        "source": "计算机网络.md",
+        "line": 32
+      },
+      {
+        "level": 3,
+        "text": "1.4 公式与计算：性能和时延",
+        "anchor": "h_14-___________",
+        "source": "计算机网络.md",
+        "line": 46
+      },
+      {
+        "level": 3,
+        "text": "1.5 原理与流程：体系结构、协议和封装",
+        "anchor": "h_15-________________",
+        "source": "计算机网络.md",
+        "line": 77
+      },
+      {
+        "level": 3,
+        "text": "1.6 易错点",
+        "anchor": "h_16-___",
+        "source": "计算机网络.md",
+        "line": 89
+      },
+      {
+        "level": 3,
+        "text": "1.7 检查清单",
+        "anchor": "h_17-____",
+        "source": "计算机网络.md",
+        "line": 98
+      },
+      {
+        "level": 2,
+        "text": "第2章 物理层",
+        "anchor": "h__2_-___",
+        "source": "计算机网络.md",
+        "line": 117
+      },
+      {
+        "level": 3,
+        "text": "2.1 本章抓手：比特怎样变成信号并共享媒体",
+        "anchor": "h_21-__________________",
+        "source": "计算机网络.md",
+        "line": 119
+      },
+      {
+        "level": 3,
+        "text": "2.2 核心概念：接口、信号和信道",
+        "anchor": "h_22-_____________",
+        "source": "计算机网络.md",
+        "line": 123
+      },
+      {
+        "level": 3,
+        "text": "2.3 核心概念：导引型与非导引型媒体",
+        "anchor": "h_23-_______________",
+        "source": "计算机网络.md",
+        "line": 137
+      },
+      {
+        "level": 3,
+        "text": "2.4 原理与流程：信道复用",
+        "anchor": "h_24-__________",
+        "source": "计算机网络.md",
+        "line": 147
+      },
+      {
+        "level": 3,
+        "text": "2.5 数字传输与宽带接入",
+        "anchor": "h_25-_________",
+        "source": "计算机网络.md",
+        "line": 171
+      },
+      {
+        "level": 3,
+        "text": "2.6 易错点与检查清单",
+        "anchor": "h_26-________",
+        "source": "计算机网络.md",
+        "line": 179
+      },
+      {
+        "level": 2,
+        "text": "第3章 数据链路层",
+        "anchor": "h__3_-_____",
+        "source": "计算机网络.md",
+        "line": 205
+      },
+      {
+        "level": 3,
+        "text": "3.1 本章抓手：把一段链路上的比特组织成可检验的帧",
+        "anchor": "h_31-______________________",
+        "source": "计算机网络.md",
+        "line": 207
+      },
+      {
+        "level": 3,
+        "text": "3.2 核心概念：成帧、透明与循环冗余检验",
+        "anchor": "h_32-_________________",
+        "source": "计算机网络.md",
+        "line": 211
+      },
+      {
+        "level": 3,
+        "text": "3.3 原理与流程：点对点协议",
+        "anchor": "h_33-___________",
+        "source": "计算机网络.md",
+        "line": 228
+      },
+      {
+        "level": 3,
+        "text": "3.4 核心概念：局域网与共享以太网",
+        "anchor": "h_34-______________",
+        "source": "计算机网络.md",
+        "line": 250
+      },
+      {
+        "level": 3,
+        "text": "3.5 地址、帧格式、集线器与交换机",
+        "anchor": "h_35-______________",
+        "source": "计算机网络.md",
+        "line": 271
+      },
+      {
+        "level": 3,
+        "text": "3.6 高速以太网与宽带接入",
+        "anchor": "h_36-__________",
+        "source": "计算机网络.md",
+        "line": 287
+      },
+      {
+        "level": 3,
+        "text": "3.7 易错点与检查清单",
+        "anchor": "h_37-________",
+        "source": "计算机网络.md",
+        "line": 293
+      },
+      {
+        "level": 2,
+        "text": "第4章 网络层",
+        "anchor": "h__4_-___",
+        "source": "计算机网络.md",
+        "line": 319
+      },
+      {
+        "level": 3,
+        "text": "4.1 本章抓手：用目的前缀选择下一跳，用逐跳链路完成交付",
+        "anchor": "h_41-_________________________",
+        "source": "计算机网络.md",
+        "line": 321
+      },
+      {
+        "level": 3,
+        "text": "4.2 核心概念：网际协议与配套协议",
+        "anchor": "h_42-______________",
+        "source": "计算机网络.md",
+        "line": 325
+      },
+      {
+        "level": 3,
+        "text": "4.3 公式与计算：IPv4（第4版网际协议）分片",
+        "anchor": "h_43-______ipv4__4________",
+        "source": "计算机网络.md",
+        "line": 347
+      },
+      {
+        "level": 3,
+        "text": "4.4 核心概念与计算：分类地址、子网和无分类编址",
+        "anchor": "h_44-_____________________",
+        "source": "计算机网络.md",
+        "line": 367
+      },
+      {
+        "level": 3,
+        "text": "4.5 原理与流程：地址解析和分组转发",
+        "anchor": "h_45-_______________",
+        "source": "计算机网络.md",
+        "line": 401
+      },
+      {
+        "level": 3,
+        "text": "4.6 核心概念：分层路由与三类协议",
+        "anchor": "h_46-______________",
+        "source": "计算机网络.md",
+        "line": 419
+      },
+      {
+        "level": 3,
+        "text": "4.7 辅助协议、多播、IPv6（第6版网际协议）、专用网与地址转换",
+        "anchor": "h_47-________ipv6__6_______________",
+        "source": "计算机网络.md",
+        "line": 431
+      },
+      {
+        "level": 3,
+        "text": "4.8 易错点与检查清单",
+        "anchor": "h_48-________",
+        "source": "计算机网络.md",
+        "line": 443
+      },
+      {
+        "level": 2,
+        "text": "第5章 运输层",
+        "anchor": "h__5_-___",
+        "source": "计算机网络.md",
+        "line": 475
+      },
+      {
+        "level": 3,
+        "text": "5.1 本章抓手：把“主机到主机”扩展为“进程到进程”",
+        "anchor": "h_51-_______________________",
+        "source": "计算机网络.md",
+        "line": 477
+      },
+      {
+        "level": 3,
+        "text": "5.2 核心概念：端口、套接字与两类运输服务",
+        "anchor": "h_52-__________________",
+        "source": "计算机网络.md",
+        "line": 481
+      },
+      {
+        "level": 3,
+        "text": "5.3 原理与流程：从停止等待到连续自动重传",
+        "anchor": "h_53-__________________",
+        "source": "计算机网络.md",
+        "line": 498
+      },
+      {
+        "level": 3,
+        "text": "5.4 核心概念：TCP（传输控制协议）首部和序号语义",
+        "anchor": "h_54-_____tcp_______________",
+        "source": "计算机网络.md",
+        "line": 514
+      },
+      {
+        "level": 3,
+        "text": "5.5 原理与计算：滑动窗口和流量控制",
+        "anchor": "h_55-_______________",
+        "source": "计算机网络.md",
+        "line": 536
+      },
+      {
+        "level": 3,
+        "text": "5.6 核心概念：拥塞控制",
+        "anchor": "h_56-_________",
+        "source": "计算机网络.md",
+        "line": 548
+      },
+      {
+        "level": 3,
+        "text": "5.7 原理与流程：三报文握手和四报文释放",
+        "anchor": "h_57-_________________",
+        "source": "计算机网络.md",
+        "line": 560
+      },
+      {
+        "level": 3,
+        "text": "5.8 易错点与检查清单",
+        "anchor": "h_58-________",
+        "source": "计算机网络.md",
+        "line": 581
+      },
+      {
+        "level": 2,
+        "text": "第6章 应用层",
+        "anchor": "h__6_-___",
+        "source": "计算机网络.md",
+        "line": 612
+      },
+      {
+        "level": 3,
+        "text": "6.1 本章抓手：协议怎样把用户动作翻译成网络交互",
+        "anchor": "h_61-_____________________",
+        "source": "计算机网络.md",
+        "line": 614
+      },
+      {
+        "level": 3,
+        "text": "6.2 核心概念与流程：域名系统",
+        "anchor": "h_62-____________",
+        "source": "计算机网络.md",
+        "line": 618
+      },
+      {
+        "level": 3,
+        "text": "6.3 原理与流程：文件传送协议",
+        "anchor": "h_63-____________",
+        "source": "计算机网络.md",
+        "line": 626
+      },
+      {
+        "level": 3,
+        "text": "6.4 核心概念与流程：万维网和超文本传送协议",
+        "anchor": "h_64-___________________",
+        "source": "计算机网络.md",
+        "line": 632
+      },
+      {
+        "level": 3,
+        "text": "6.5 原理与流程：电子邮件",
+        "anchor": "h_65-__________",
+        "source": "计算机网络.md",
+        "line": 654
+      },
+      {
+        "level": 3,
+        "text": "6.6 原理与流程：动态主机配置协议",
+        "anchor": "h_66-______________",
+        "source": "计算机网络.md",
+        "line": 669
+      },
+      {
+        "level": 3,
+        "text": "6.7 核心概念与流程：P2P（对等）应用",
+        "anchor": "h_67-________p2p______",
+        "source": "计算机网络.md",
+        "line": 677
+      },
+      {
+        "level": 3,
+        "text": "6.8 易错点与检查清单",
+        "anchor": "h_68-________",
+        "source": "计算机网络.md",
+        "line": 685
+      },
+      {
+        "level": 2,
+        "text": "跨章串联与资料边界",
+        "anchor": "h__________",
+        "source": "计算机网络.md",
+        "line": 717
+      },
+      {
+        "level": 3,
+        "text": "一次网页访问的层次主线",
+        "anchor": "h____________",
+        "source": "计算机网络.md",
+        "line": 719
+      },
+      {
+        "level": 3,
+        "text": "资料边界与核对提醒",
+        "anchor": "h___________84604f2",
+        "source": "计算机网络.md",
+        "line": 730
+      },
+      {
+        "level": 2,
+        "text": "实际源文件",
+        "anchor": "h_______7c94ef4",
+        "source": "计算机网络.md",
+        "line": 738
+      }
+    ],
+    "external_links": 0,
+    "formulas": 72,
+    "source_files": [
+      {
+        "path": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\计算机网络\\计算机网络.md",
+        "sha256": "62fe8966c9cb0533c2a001ddd2a82e3bc1925ac9f79de855bfa84e0813130bcd"
+      }
+    ]
+  },
+  "render": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "计算机网络",
+        "anchor": "h______",
+        "source": "计算机网络.md",
+        "line": 1
+      },
+      {
+        "level": 2,
+        "text": "第1章 概述",
+        "anchor": "h__1_-__",
+        "source": "计算机网络.md",
+        "line": 7
+      },
+      {
+        "level": 3,
+        "text": "1.1 本章抓手：用“交换—性能—分层”串起全网",
+        "anchor": "h_11-____________________",
+        "source": "计算机网络.md",
+        "line": 9
+      },
+      {
+        "level": 3,
+        "text": "1.2 核心概念：互联网、组成、发展与类别",
+        "anchor": "h_12-_________________",
+        "source": "计算机网络.md",
+        "line": 17
+      },
+      {
+        "level": 3,
+        "text": "1.3 原理与流程：三种交换方式",
+        "anchor": "h_13-____________",
+        "source": "计算机网络.md",
+        "line": 32
+      },
+      {
+        "level": 3,
+        "text": "1.4 公式与计算：性能和时延",
+        "anchor": "h_14-___________",
+        "source": "计算机网络.md",
+        "line": 46
+      },
+      {
+        "level": 3,
+        "text": "1.5 原理与流程：体系结构、协议和封装",
+        "anchor": "h_15-________________",
+        "source": "计算机网络.md",
+        "line": 77
+      },
+      {
+        "level": 3,
+        "text": "1.6 易错点",
+        "anchor": "h_16-___",
+        "source": "计算机网络.md",
+        "line": 89
+      },
+      {
+        "level": 3,
+        "text": "1.7 检查清单",
+        "anchor": "h_17-____",
+        "source": "计算机网络.md",
+        "line": 98
+      },
+      {
+        "level": 2,
+        "text": "第2章 物理层",
+        "anchor": "h__2_-___",
+        "source": "计算机网络.md",
+        "line": 117
+      },
+      {
+        "level": 3,
+        "text": "2.1 本章抓手：比特怎样变成信号并共享媒体",
+        "anchor": "h_21-__________________",
+        "source": "计算机网络.md",
+        "line": 119
+      },
+      {
+        "level": 3,
+        "text": "2.2 核心概念：接口、信号和信道",
+        "anchor": "h_22-_____________",
+        "source": "计算机网络.md",
+        "line": 123
+      },
+      {
+        "level": 3,
+        "text": "2.3 核心概念：导引型与非导引型媒体",
+        "anchor": "h_23-_______________",
+        "source": "计算机网络.md",
+        "line": 137
+      },
+      {
+        "level": 3,
+        "text": "2.4 原理与流程：信道复用",
+        "anchor": "h_24-__________",
+        "source": "计算机网络.md",
+        "line": 147
+      },
+      {
+        "level": 3,
+        "text": "2.5 数字传输与宽带接入",
+        "anchor": "h_25-_________",
+        "source": "计算机网络.md",
+        "line": 171
+      },
+      {
+        "level": 3,
+        "text": "2.6 易错点与检查清单",
+        "anchor": "h_26-________",
+        "source": "计算机网络.md",
+        "line": 179
+      },
+      {
+        "level": 2,
+        "text": "第3章 数据链路层",
+        "anchor": "h__3_-_____",
+        "source": "计算机网络.md",
+        "line": 205
+      },
+      {
+        "level": 3,
+        "text": "3.1 本章抓手：把一段链路上的比特组织成可检验的帧",
+        "anchor": "h_31-______________________",
+        "source": "计算机网络.md",
+        "line": 207
+      },
+      {
+        "level": 3,
+        "text": "3.2 核心概念：成帧、透明与循环冗余检验",
+        "anchor": "h_32-_________________",
+        "source": "计算机网络.md",
+        "line": 211
+      },
+      {
+        "level": 3,
+        "text": "3.3 原理与流程：点对点协议",
+        "anchor": "h_33-___________",
+        "source": "计算机网络.md",
+        "line": 228
+      },
+      {
+        "level": 3,
+        "text": "3.4 核心概念：局域网与共享以太网",
+        "anchor": "h_34-______________",
+        "source": "计算机网络.md",
+        "line": 250
+      },
+      {
+        "level": 3,
+        "text": "3.5 地址、帧格式、集线器与交换机",
+        "anchor": "h_35-______________",
+        "source": "计算机网络.md",
+        "line": 271
+      },
+      {
+        "level": 3,
+        "text": "3.6 高速以太网与宽带接入",
+        "anchor": "h_36-__________",
+        "source": "计算机网络.md",
+        "line": 287
+      },
+      {
+        "level": 3,
+        "text": "3.7 易错点与检查清单",
+        "anchor": "h_37-________",
+        "source": "计算机网络.md",
+        "line": 293
+      },
+      {
+        "level": 2,
+        "text": "第4章 网络层",
+        "anchor": "h__4_-___",
+        "source": "计算机网络.md",
+        "line": 319
+      },
+      {
+        "level": 3,
+        "text": "4.1 本章抓手：用目的前缀选择下一跳，用逐跳链路完成交付",
+        "anchor": "h_41-_________________________",
+        "source": "计算机网络.md",
+        "line": 321
+      },
+      {
+        "level": 3,
+        "text": "4.2 核心概念：网际协议与配套协议",
+        "anchor": "h_42-______________",
+        "source": "计算机网络.md",
+        "line": 325
+      },
+      {
+        "level": 3,
+        "text": "4.3 公式与计算：IPv4（第4版网际协议）分片",
+        "anchor": "h_43-______ipv4__4________",
+        "source": "计算机网络.md",
+        "line": 347
+      },
+      {
+        "level": 3,
+        "text": "4.4 核心概念与计算：分类地址、子网和无分类编址",
+        "anchor": "h_44-_____________________",
+        "source": "计算机网络.md",
+        "line": 367
+      },
+      {
+        "level": 3,
+        "text": "4.5 原理与流程：地址解析和分组转发",
+        "anchor": "h_45-_______________",
+        "source": "计算机网络.md",
+        "line": 401
+      },
+      {
+        "level": 3,
+        "text": "4.6 核心概念：分层路由与三类协议",
+        "anchor": "h_46-______________",
+        "source": "计算机网络.md",
+        "line": 419
+      },
+      {
+        "level": 3,
+        "text": "4.7 辅助协议、多播、IPv6（第6版网际协议）、专用网与地址转换",
+        "anchor": "h_47-________ipv6__6_______________",
+        "source": "计算机网络.md",
+        "line": 431
+      },
+      {
+        "level": 3,
+        "text": "4.8 易错点与检查清单",
+        "anchor": "h_48-________",
+        "source": "计算机网络.md",
+        "line": 443
+      },
+      {
+        "level": 2,
+        "text": "第5章 运输层",
+        "anchor": "h__5_-___",
+        "source": "计算机网络.md",
+        "line": 475
+      },
+      {
+        "level": 3,
+        "text": "5.1 本章抓手：把“主机到主机”扩展为“进程到进程”",
+        "anchor": "h_51-_______________________",
+        "source": "计算机网络.md",
+        "line": 477
+      },
+      {
+        "level": 3,
+        "text": "5.2 核心概念：端口、套接字与两类运输服务",
+        "anchor": "h_52-__________________",
+        "source": "计算机网络.md",
+        "line": 481
+      },
+      {
+        "level": 3,
+        "text": "5.3 原理与流程：从停止等待到连续自动重传",
+        "anchor": "h_53-__________________",
+        "source": "计算机网络.md",
+        "line": 498
+      },
+      {
+        "level": 3,
+        "text": "5.4 核心概念：TCP（传输控制协议）首部和序号语义",
+        "anchor": "h_54-_____tcp_______________",
+        "source": "计算机网络.md",
+        "line": 514
+      },
+      {
+        "level": 3,
+        "text": "5.5 原理与计算：滑动窗口和流量控制",
+        "anchor": "h_55-_______________",
+        "source": "计算机网络.md",
+        "line": 536
+      },
+      {
+        "level": 3,
+        "text": "5.6 核心概念：拥塞控制",
+        "anchor": "h_56-_________",
+        "source": "计算机网络.md",
+        "line": 548
+      },
+      {
+        "level": 3,
+        "text": "5.7 原理与流程：三报文握手和四报文释放",
+        "anchor": "h_57-_________________",
+        "source": "计算机网络.md",
+        "line": 560
+      },
+      {
+        "level": 3,
+        "text": "5.8 易错点与检查清单",
+        "anchor": "h_58-________",
+        "source": "计算机网络.md",
+        "line": 581
+      },
+      {
+        "level": 2,
+        "text": "第6章 应用层",
+        "anchor": "h__6_-___",
+        "source": "计算机网络.md",
+        "line": 612
+      },
+      {
+        "level": 3,
+        "text": "6.1 本章抓手：协议怎样把用户动作翻译成网络交互",
+        "anchor": "h_61-_____________________",
+        "source": "计算机网络.md",
+        "line": 614
+      },
+      {
+        "level": 3,
+        "text": "6.2 核心概念与流程：域名系统",
+        "anchor": "h_62-____________",
+        "source": "计算机网络.md",
+        "line": 618
+      },
+      {
+        "level": 3,
+        "text": "6.3 原理与流程：文件传送协议",
+        "anchor": "h_63-____________",
+        "source": "计算机网络.md",
+        "line": 626
+      },
+      {
+        "level": 3,
+        "text": "6.4 核心概念与流程：万维网和超文本传送协议",
+        "anchor": "h_64-___________________",
+        "source": "计算机网络.md",
+        "line": 632
+      },
+      {
+        "level": 3,
+        "text": "6.5 原理与流程：电子邮件",
+        "anchor": "h_65-__________",
+        "source": "计算机网络.md",
+        "line": 654
+      },
+      {
+        "level": 3,
+        "text": "6.6 原理与流程：动态主机配置协议",
+        "anchor": "h_66-______________",
+        "source": "计算机网络.md",
+        "line": 669
+      },
+      {
+        "level": 3,
+        "text": "6.7 核心概念与流程：P2P（对等）应用",
+        "anchor": "h_67-________p2p______",
+        "source": "计算机网络.md",
+        "line": 677
+      },
+      {
+        "level": 3,
+        "text": "6.8 易错点与检查清单",
+        "anchor": "h_68-________",
+        "source": "计算机网络.md",
+        "line": 685
+      },
+      {
+        "level": 2,
+        "text": "跨章串联与资料边界",
+        "anchor": "h__________",
+        "source": "计算机网络.md",
+        "line": 717
+      },
+      {
+        "level": 3,
+        "text": "一次网页访问的层次主线",
+        "anchor": "h____________",
+        "source": "计算机网络.md",
+        "line": 719
+      },
+      {
+        "level": 3,
+        "text": "资料边界与核对提醒",
+        "anchor": "h___________84604f2",
+        "source": "计算机网络.md",
+        "line": 730
+      },
+      {
+        "level": 2,
+        "text": "实际源文件",
+        "anchor": "h_______7c94ef4",
+        "source": "计算机网络.md",
+        "line": 738
+      }
+    ],
+    "warnings": [],
+    "mermaid": [],
+    "images": 0,
+    "tables": 5,
+    "code_blocks": 0,
+    "formulas": 72,
+    "external_links": 0
+  },
+  "word": {
+    "input": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\.build\\计算机网络\\计算机网络.building.docx",
+    "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\.build\\计算机网络\\计算机网络.raw.pdf",
+    "wordVersion": "16.0",
+    "pages": 43,
+    "tablesOfContents": [
+      {
+        "index": 1,
+        "paragraphs": 56,
+        "textCharacters": 1113,
+        "includeHyperlinks": true
+      }
+    ],
+    "bookmarks": 55,
+    "hyperlinks": 55,
+    "pdfBytes": 1293452,
+    "updatedFields": true,
+    "exported": true
+  },
+  "verificationReport": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\计算机网络.verify.json",
+  "samplesDir": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\计算机网络_抽样页",
+  "capabilities": {
+    "python": "C:\\Python314\\python.exe",
+    "pythonVersion": "3.14.7",
+    "dependencies": {
+      "python-docx": true,
+      "pypdf": true,
+      "Pillow": true
+    },
+    "wordProgID": true,
+    "powershell": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+    "mmdc": null,
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "nodeVersion": "v24.21.0",
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "mermaidRenderer": "built-in SVG subset + local Chrome/Edge PNG rasterizer",
+    "pymupdfAvailable": true,
+    "pymupdfProbes": [
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\样张\\页面对照\\_renderer\\lib",
+        "returncode": 0,
+        "detail": "2.2"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.runtime\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf-runtime",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      }
+    ]
+  },
+  "passed": true,
+  "errors": [],
+  "warnings": []
+}

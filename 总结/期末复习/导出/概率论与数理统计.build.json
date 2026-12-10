@@ -1,0 +1,954 @@
+{
+  "book": "概率论与数理统计",
+  "ident": "custom",
+  "docx": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\概率论与数理统计.docx",
+  "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\概率论与数理统计.pdf",
+  "expected": {
+    "title": "概率论与数理统计",
+    "version": "v1.0",
+    "source_date": "2026-12-10",
+    "headings": [
+      {
+        "level": 1,
+        "text": "概率论与数理统计",
+        "anchor": "h_________",
+        "source": "概率论与数理统计.md",
+        "line": 1
+      },
+      {
+        "level": 2,
+        "text": "第1章 概率论的基本概念",
+        "anchor": "h__1_-________",
+        "source": "概率论与数理统计.md",
+        "line": 9
+      },
+      {
+        "level": 3,
+        "text": "1.1 随机事件的关系与运算",
+        "anchor": "h_11-__________",
+        "source": "概率论与数理统计.md",
+        "line": 11
+      },
+      {
+        "level": 3,
+        "text": "1.2 概率的性质与古典概率",
+        "anchor": "h_12-__________",
+        "source": "概率论与数理统计.md",
+        "line": 41
+      },
+      {
+        "level": 3,
+        "text": "1.3 条件概率、全概率与贝叶斯公式",
+        "anchor": "h_13-______________",
+        "source": "概率论与数理统计.md",
+        "line": 79
+      },
+      {
+        "level": 3,
+        "text": "1.4 事件的独立性",
+        "anchor": "h_14-______",
+        "source": "概率论与数理统计.md",
+        "line": 115
+      },
+      {
+        "level": 3,
+        "text": "1.5 公式选择与题型拆解",
+        "anchor": "h_15-_________",
+        "source": "概率论与数理统计.md",
+        "line": 133
+      },
+      {
+        "level": 3,
+        "text": "1.6 本章练习（不提供答案）",
+        "anchor": "h_16-___________",
+        "source": "概率论与数理统计.md",
+        "line": 145
+      },
+      {
+        "level": 2,
+        "text": "第2章 随机变量及其分布",
+        "anchor": "h__2_-________",
+        "source": "概率论与数理统计.md",
+        "line": 161
+      },
+      {
+        "level": 3,
+        "text": "2.1 随机变量与分布函数",
+        "anchor": "h_21-_________",
+        "source": "概率论与数理统计.md",
+        "line": 163
+      },
+      {
+        "level": 3,
+        "text": "2.2 离散型随机变量",
+        "anchor": "h_22-_______",
+        "source": "概率论与数理统计.md",
+        "line": 189
+      },
+      {
+        "level": 3,
+        "text": "2.3 连续型随机变量",
+        "anchor": "h_23-_______",
+        "source": "概率论与数理统计.md",
+        "line": 207
+      },
+      {
+        "level": 3,
+        "text": "2.4 连续型随机变量函数的分布",
+        "anchor": "h_24-____________",
+        "source": "概率论与数理统计.md",
+        "line": 229
+      },
+      {
+        "level": 3,
+        "text": "2.5 六种重要分布及期望、方差",
+        "anchor": "h_25-____________",
+        "source": "概率论与数理统计.md",
+        "line": 249
+      },
+      {
+        "level": 3,
+        "text": "2.6 分布识别与计算路线",
+        "anchor": "h_26-_________",
+        "source": "概率论与数理统计.md",
+        "line": 276
+      },
+      {
+        "level": 3,
+        "text": "2.7 本章练习（不提供答案）",
+        "anchor": "h_27-___________",
+        "source": "概率论与数理统计.md",
+        "line": 300
+      },
+      {
+        "level": 2,
+        "text": "第3章 多维随机变量及其分布",
+        "anchor": "h__3_-__________",
+        "source": "概率论与数理统计.md",
+        "line": 332
+      },
+      {
+        "level": 3,
+        "text": "3.1 二维联合分布函数",
+        "anchor": "h_31-________",
+        "source": "概率论与数理统计.md",
+        "line": 334
+      },
+      {
+        "level": 3,
+        "text": "3.2 二维离散型：边缘、条件与独立",
+        "anchor": "h_32-______________",
+        "source": "概率论与数理统计.md",
+        "line": 363
+      },
+      {
+        "level": 3,
+        "text": "3.3 二维连续型：边缘、条件与概率",
+        "anchor": "h_33-______________",
+        "source": "概率论与数理统计.md",
+        "line": 394
+      },
+      {
+        "level": 3,
+        "text": "3.4 二维随机变量函数的分布",
+        "anchor": "h_34-___________",
+        "source": "概率论与数理统计.md",
+        "line": 436
+      },
+      {
+        "level": 3,
+        "text": "3.5 区域、条件与独立性的操作细节",
+        "anchor": "h_35-______________",
+        "source": "概率论与数理统计.md",
+        "line": 473
+      },
+      {
+        "level": 3,
+        "text": "3.6 本章易混点",
+        "anchor": "h_36-_____",
+        "source": "概率论与数理统计.md",
+        "line": 489
+      },
+      {
+        "level": 3,
+        "text": "3.7 本章练习（不提供答案）",
+        "anchor": "h_37-___________",
+        "source": "概率论与数理统计.md",
+        "line": 496
+      },
+      {
+        "level": 2,
+        "text": "第4章 随机变量的数字特征",
+        "anchor": "h__4_-_________",
+        "source": "概率论与数理统计.md",
+        "line": 528
+      },
+      {
+        "level": 3,
+        "text": "4.1 数学期望的定义与计算",
+        "anchor": "h_41-__________",
+        "source": "概率论与数理统计.md",
+        "line": 530
+      },
+      {
+        "level": 3,
+        "text": "4.2 方差与标准差",
+        "anchor": "h_42-______",
+        "source": "概率论与数理统计.md",
+        "line": 568
+      },
+      {
+        "level": 3,
+        "text": "4.3 协方差与相关系数",
+        "anchor": "h_43-________",
+        "source": "概率论与数理统计.md",
+        "line": 598
+      },
+      {
+        "level": 3,
+        "text": "4.4 不相关与独立",
+        "anchor": "h_44-______",
+        "source": "概率论与数理统计.md",
+        "line": 631
+      },
+      {
+        "level": 3,
+        "text": "4.5 数字特征的题型路线与检查",
+        "anchor": "h_45-____________",
+        "source": "概率论与数理统计.md",
+        "line": 658
+      },
+      {
+        "level": 3,
+        "text": "4.6 本章练习（不提供答案）",
+        "anchor": "h_46-___________",
+        "source": "概率论与数理统计.md",
+        "line": 672
+      },
+      {
+        "level": 2,
+        "text": "第5章 大数定律与中心极限定理",
+        "anchor": "h__5_-___________",
+        "source": "概率论与数理统计.md",
+        "line": 688
+      },
+      {
+        "level": 3,
+        "text": "5.1 独立同分布中心极限定理",
+        "anchor": "h_51-___________",
+        "source": "概率论与数理统计.md",
+        "line": 690
+      },
+      {
+        "level": 3,
+        "text": "5.2 大数定律与中心极限定理的分工",
+        "anchor": "h_52-______________",
+        "source": "概率论与数理统计.md",
+        "line": 725
+      },
+      {
+        "level": 3,
+        "text": "5.3 近似计算的端点与精度",
+        "anchor": "h_53-__________",
+        "source": "概率论与数理统计.md",
+        "line": 737
+      },
+      {
+        "level": 3,
+        "text": "5.4 与正态精确结论的区别",
+        "anchor": "h_54-__________",
+        "source": "概率论与数理统计.md",
+        "line": 745
+      },
+      {
+        "level": 3,
+        "text": "5.5 本章练习（不提供答案）",
+        "anchor": "h_55-___________",
+        "source": "概率论与数理统计.md",
+        "line": 749
+      },
+      {
+        "level": 2,
+        "text": "第6章 样本及抽样分布",
+        "anchor": "h__6_-_______",
+        "source": "概率论与数理统计.md",
+        "line": 771
+      },
+      {
+        "level": 3,
+        "text": "6.1 简单随机样本与常用统计量",
+        "anchor": "h_61-____________",
+        "source": "概率论与数理统计.md",
+        "line": 773
+      },
+      {
+        "level": 3,
+        "text": "6.2 三种重要抽样分布",
+        "anchor": "h_62-________",
+        "source": "概率论与数理统计.md",
+        "line": 804
+      },
+      {
+        "level": 3,
+        "text": "6.3 上 α 分位点",
+        "anchor": "h_63-_-_-___",
+        "source": "概率论与数理统计.md",
+        "line": 834
+      },
+      {
+        "level": 3,
+        "text": "6.4 正态总体样本均值与样本方差的核心定理",
+        "anchor": "h_64-__________________",
+        "source": "概率论与数理统计.md",
+        "line": 866
+      },
+      {
+        "level": 3,
+        "text": "6.5 抽样分布的构造与自由度",
+        "anchor": "h_65-___________",
+        "source": "概率论与数理统计.md",
+        "line": 912
+      },
+      {
+        "level": 3,
+        "text": "6.6 本章练习（不提供答案）",
+        "anchor": "h_66-___________",
+        "source": "概率论与数理统计.md",
+        "line": 928
+      },
+      {
+        "level": 2,
+        "text": "第7章 参数估计",
+        "anchor": "h__7_-____",
+        "source": "概率论与数理统计.md",
+        "line": 961
+      },
+      {
+        "level": 3,
+        "text": "7.1 矩估计的一般方法",
+        "anchor": "h_71-________",
+        "source": "概率论与数理统计.md",
+        "line": 963
+      },
+      {
+        "level": 3,
+        "text": "7.2 最大似然估计的一般方法",
+        "anchor": "h_72-___________",
+        "source": "概率论与数理统计.md",
+        "line": 984
+      },
+      {
+        "level": 3,
+        "text": "7.3 无偏性与有效性",
+        "anchor": "h_73-_______",
+        "source": "概率论与数理统计.md",
+        "line": 1013
+      },
+      {
+        "level": 3,
+        "text": "7.4 置信区间与单侧置信限",
+        "anchor": "h_74-__________",
+        "source": "概率论与数理统计.md",
+        "line": 1031
+      },
+      {
+        "level": 3,
+        "text": "7.5 常见估计结构与置信区间选型",
+        "anchor": "h_75-_____________",
+        "source": "概率论与数理统计.md",
+        "line": 1099
+      },
+      {
+        "level": 3,
+        "text": "7.6 本章练习（不提供答案）",
+        "anchor": "h_76-___________",
+        "source": "概率论与数理统计.md",
+        "line": 1135
+      },
+      {
+        "level": 2,
+        "text": "第8章 假设检验",
+        "anchor": "h__8_-____",
+        "source": "概率论与数理统计.md",
+        "line": 1174
+      },
+      {
+        "level": 3,
+        "text": "8.1 基本思想与两类错误",
+        "anchor": "h_81-_________",
+        "source": "概率论与数理统计.md",
+        "line": 1176
+      },
+      {
+        "level": 3,
+        "text": "8.2 一个正态总体均值的检验",
+        "anchor": "h_82-___________",
+        "source": "概率论与数理统计.md",
+        "line": 1190
+      },
+      {
+        "level": 3,
+        "text": "8.3 正态总体方差的检验",
+        "anchor": "h_83-_________",
+        "source": "概率论与数理统计.md",
+        "line": 1214
+      },
+      {
+        "level": 3,
+        "text": "8.4 置信区间与检验的联系",
+        "anchor": "h_84-__________",
+        "source": "概率论与数理统计.md",
+        "line": 1250
+      },
+      {
+        "level": 3,
+        "text": "8.5 检验选型、临界值与结论措辞",
+        "anchor": "h_85-_____________",
+        "source": "概率论与数理统计.md",
+        "line": 1256
+      },
+      {
+        "level": 3,
+        "text": "8.6 本章练习（不提供答案）",
+        "anchor": "h_86-___________",
+        "source": "概率论与数理统计.md",
+        "line": 1276
+      },
+      {
+        "level": 2,
+        "text": "附录：实际源文件与年份",
+        "anchor": "h____________",
+        "source": "概率论与数理统计.md",
+        "line": 1302
+      },
+      {
+        "level": 3,
+        "text": "附录A 跨章复习检查清单",
+        "anchor": "h___a-________",
+        "source": "概率论与数理统计.md",
+        "line": 1315
+      },
+      {
+        "level": 3,
+        "text": "附录B 建议复习顺序",
+        "anchor": "h___b-______",
+        "source": "概率论与数理统计.md",
+        "line": 1333
+      }
+    ],
+    "external_links": 0,
+    "formulas": 718,
+    "source_files": [
+      {
+        "path": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\概率论与数理统计\\概率论与数理统计.md",
+        "sha256": "ee3bfae6dbccbac309789f6d409e6eba9f51b9f1558c109223ef41dd93a73203"
+      }
+    ]
+  },
+  "render": {
+    "headings": [
+      {
+        "level": 1,
+        "text": "概率论与数理统计",
+        "anchor": "h_________",
+        "source": "概率论与数理统计.md",
+        "line": 1
+      },
+      {
+        "level": 2,
+        "text": "第1章 概率论的基本概念",
+        "anchor": "h__1_-________",
+        "source": "概率论与数理统计.md",
+        "line": 9
+      },
+      {
+        "level": 3,
+        "text": "1.1 随机事件的关系与运算",
+        "anchor": "h_11-__________",
+        "source": "概率论与数理统计.md",
+        "line": 11
+      },
+      {
+        "level": 3,
+        "text": "1.2 概率的性质与古典概率",
+        "anchor": "h_12-__________",
+        "source": "概率论与数理统计.md",
+        "line": 41
+      },
+      {
+        "level": 3,
+        "text": "1.3 条件概率、全概率与贝叶斯公式",
+        "anchor": "h_13-______________",
+        "source": "概率论与数理统计.md",
+        "line": 79
+      },
+      {
+        "level": 3,
+        "text": "1.4 事件的独立性",
+        "anchor": "h_14-______",
+        "source": "概率论与数理统计.md",
+        "line": 115
+      },
+      {
+        "level": 3,
+        "text": "1.5 公式选择与题型拆解",
+        "anchor": "h_15-_________",
+        "source": "概率论与数理统计.md",
+        "line": 133
+      },
+      {
+        "level": 3,
+        "text": "1.6 本章练习（不提供答案）",
+        "anchor": "h_16-___________",
+        "source": "概率论与数理统计.md",
+        "line": 145
+      },
+      {
+        "level": 2,
+        "text": "第2章 随机变量及其分布",
+        "anchor": "h__2_-________",
+        "source": "概率论与数理统计.md",
+        "line": 161
+      },
+      {
+        "level": 3,
+        "text": "2.1 随机变量与分布函数",
+        "anchor": "h_21-_________",
+        "source": "概率论与数理统计.md",
+        "line": 163
+      },
+      {
+        "level": 3,
+        "text": "2.2 离散型随机变量",
+        "anchor": "h_22-_______",
+        "source": "概率论与数理统计.md",
+        "line": 189
+      },
+      {
+        "level": 3,
+        "text": "2.3 连续型随机变量",
+        "anchor": "h_23-_______",
+        "source": "概率论与数理统计.md",
+        "line": 207
+      },
+      {
+        "level": 3,
+        "text": "2.4 连续型随机变量函数的分布",
+        "anchor": "h_24-____________",
+        "source": "概率论与数理统计.md",
+        "line": 229
+      },
+      {
+        "level": 3,
+        "text": "2.5 六种重要分布及期望、方差",
+        "anchor": "h_25-____________",
+        "source": "概率论与数理统计.md",
+        "line": 249
+      },
+      {
+        "level": 3,
+        "text": "2.6 分布识别与计算路线",
+        "anchor": "h_26-_________",
+        "source": "概率论与数理统计.md",
+        "line": 276
+      },
+      {
+        "level": 3,
+        "text": "2.7 本章练习（不提供答案）",
+        "anchor": "h_27-___________",
+        "source": "概率论与数理统计.md",
+        "line": 300
+      },
+      {
+        "level": 2,
+        "text": "第3章 多维随机变量及其分布",
+        "anchor": "h__3_-__________",
+        "source": "概率论与数理统计.md",
+        "line": 332
+      },
+      {
+        "level": 3,
+        "text": "3.1 二维联合分布函数",
+        "anchor": "h_31-________",
+        "source": "概率论与数理统计.md",
+        "line": 334
+      },
+      {
+        "level": 3,
+        "text": "3.2 二维离散型：边缘、条件与独立",
+        "anchor": "h_32-______________",
+        "source": "概率论与数理统计.md",
+        "line": 363
+      },
+      {
+        "level": 3,
+        "text": "3.3 二维连续型：边缘、条件与概率",
+        "anchor": "h_33-______________",
+        "source": "概率论与数理统计.md",
+        "line": 394
+      },
+      {
+        "level": 3,
+        "text": "3.4 二维随机变量函数的分布",
+        "anchor": "h_34-___________",
+        "source": "概率论与数理统计.md",
+        "line": 436
+      },
+      {
+        "level": 3,
+        "text": "3.5 区域、条件与独立性的操作细节",
+        "anchor": "h_35-______________",
+        "source": "概率论与数理统计.md",
+        "line": 473
+      },
+      {
+        "level": 3,
+        "text": "3.6 本章易混点",
+        "anchor": "h_36-_____",
+        "source": "概率论与数理统计.md",
+        "line": 489
+      },
+      {
+        "level": 3,
+        "text": "3.7 本章练习（不提供答案）",
+        "anchor": "h_37-___________",
+        "source": "概率论与数理统计.md",
+        "line": 496
+      },
+      {
+        "level": 2,
+        "text": "第4章 随机变量的数字特征",
+        "anchor": "h__4_-_________",
+        "source": "概率论与数理统计.md",
+        "line": 528
+      },
+      {
+        "level": 3,
+        "text": "4.1 数学期望的定义与计算",
+        "anchor": "h_41-__________",
+        "source": "概率论与数理统计.md",
+        "line": 530
+      },
+      {
+        "level": 3,
+        "text": "4.2 方差与标准差",
+        "anchor": "h_42-______",
+        "source": "概率论与数理统计.md",
+        "line": 568
+      },
+      {
+        "level": 3,
+        "text": "4.3 协方差与相关系数",
+        "anchor": "h_43-________",
+        "source": "概率论与数理统计.md",
+        "line": 598
+      },
+      {
+        "level": 3,
+        "text": "4.4 不相关与独立",
+        "anchor": "h_44-______",
+        "source": "概率论与数理统计.md",
+        "line": 631
+      },
+      {
+        "level": 3,
+        "text": "4.5 数字特征的题型路线与检查",
+        "anchor": "h_45-____________",
+        "source": "概率论与数理统计.md",
+        "line": 658
+      },
+      {
+        "level": 3,
+        "text": "4.6 本章练习（不提供答案）",
+        "anchor": "h_46-___________",
+        "source": "概率论与数理统计.md",
+        "line": 672
+      },
+      {
+        "level": 2,
+        "text": "第5章 大数定律与中心极限定理",
+        "anchor": "h__5_-___________",
+        "source": "概率论与数理统计.md",
+        "line": 688
+      },
+      {
+        "level": 3,
+        "text": "5.1 独立同分布中心极限定理",
+        "anchor": "h_51-___________",
+        "source": "概率论与数理统计.md",
+        "line": 690
+      },
+      {
+        "level": 3,
+        "text": "5.2 大数定律与中心极限定理的分工",
+        "anchor": "h_52-______________",
+        "source": "概率论与数理统计.md",
+        "line": 725
+      },
+      {
+        "level": 3,
+        "text": "5.3 近似计算的端点与精度",
+        "anchor": "h_53-__________",
+        "source": "概率论与数理统计.md",
+        "line": 737
+      },
+      {
+        "level": 3,
+        "text": "5.4 与正态精确结论的区别",
+        "anchor": "h_54-__________",
+        "source": "概率论与数理统计.md",
+        "line": 745
+      },
+      {
+        "level": 3,
+        "text": "5.5 本章练习（不提供答案）",
+        "anchor": "h_55-___________",
+        "source": "概率论与数理统计.md",
+        "line": 749
+      },
+      {
+        "level": 2,
+        "text": "第6章 样本及抽样分布",
+        "anchor": "h__6_-_______",
+        "source": "概率论与数理统计.md",
+        "line": 771
+      },
+      {
+        "level": 3,
+        "text": "6.1 简单随机样本与常用统计量",
+        "anchor": "h_61-____________",
+        "source": "概率论与数理统计.md",
+        "line": 773
+      },
+      {
+        "level": 3,
+        "text": "6.2 三种重要抽样分布",
+        "anchor": "h_62-________",
+        "source": "概率论与数理统计.md",
+        "line": 804
+      },
+      {
+        "level": 3,
+        "text": "6.3 上 α 分位点",
+        "anchor": "h_63-_-_-___",
+        "source": "概率论与数理统计.md",
+        "line": 834
+      },
+      {
+        "level": 3,
+        "text": "6.4 正态总体样本均值与样本方差的核心定理",
+        "anchor": "h_64-__________________",
+        "source": "概率论与数理统计.md",
+        "line": 866
+      },
+      {
+        "level": 3,
+        "text": "6.5 抽样分布的构造与自由度",
+        "anchor": "h_65-___________",
+        "source": "概率论与数理统计.md",
+        "line": 912
+      },
+      {
+        "level": 3,
+        "text": "6.6 本章练习（不提供答案）",
+        "anchor": "h_66-___________",
+        "source": "概率论与数理统计.md",
+        "line": 928
+      },
+      {
+        "level": 2,
+        "text": "第7章 参数估计",
+        "anchor": "h__7_-____",
+        "source": "概率论与数理统计.md",
+        "line": 961
+      },
+      {
+        "level": 3,
+        "text": "7.1 矩估计的一般方法",
+        "anchor": "h_71-________",
+        "source": "概率论与数理统计.md",
+        "line": 963
+      },
+      {
+        "level": 3,
+        "text": "7.2 最大似然估计的一般方法",
+        "anchor": "h_72-___________",
+        "source": "概率论与数理统计.md",
+        "line": 984
+      },
+      {
+        "level": 3,
+        "text": "7.3 无偏性与有效性",
+        "anchor": "h_73-_______",
+        "source": "概率论与数理统计.md",
+        "line": 1013
+      },
+      {
+        "level": 3,
+        "text": "7.4 置信区间与单侧置信限",
+        "anchor": "h_74-__________",
+        "source": "概率论与数理统计.md",
+        "line": 1031
+      },
+      {
+        "level": 3,
+        "text": "7.5 常见估计结构与置信区间选型",
+        "anchor": "h_75-_____________",
+        "source": "概率论与数理统计.md",
+        "line": 1099
+      },
+      {
+        "level": 3,
+        "text": "7.6 本章练习（不提供答案）",
+        "anchor": "h_76-___________",
+        "source": "概率论与数理统计.md",
+        "line": 1135
+      },
+      {
+        "level": 2,
+        "text": "第8章 假设检验",
+        "anchor": "h__8_-____",
+        "source": "概率论与数理统计.md",
+        "line": 1174
+      },
+      {
+        "level": 3,
+        "text": "8.1 基本思想与两类错误",
+        "anchor": "h_81-_________",
+        "source": "概率论与数理统计.md",
+        "line": 1176
+      },
+      {
+        "level": 3,
+        "text": "8.2 一个正态总体均值的检验",
+        "anchor": "h_82-___________",
+        "source": "概率论与数理统计.md",
+        "line": 1190
+      },
+      {
+        "level": 3,
+        "text": "8.3 正态总体方差的检验",
+        "anchor": "h_83-_________",
+        "source": "概率论与数理统计.md",
+        "line": 1214
+      },
+      {
+        "level": 3,
+        "text": "8.4 置信区间与检验的联系",
+        "anchor": "h_84-__________",
+        "source": "概率论与数理统计.md",
+        "line": 1250
+      },
+      {
+        "level": 3,
+        "text": "8.5 检验选型、临界值与结论措辞",
+        "anchor": "h_85-_____________",
+        "source": "概率论与数理统计.md",
+        "line": 1256
+      },
+      {
+        "level": 3,
+        "text": "8.6 本章练习（不提供答案）",
+        "anchor": "h_86-___________",
+        "source": "概率论与数理统计.md",
+        "line": 1276
+      },
+      {
+        "level": 2,
+        "text": "附录：实际源文件与年份",
+        "anchor": "h____________",
+        "source": "概率论与数理统计.md",
+        "line": 1302
+      },
+      {
+        "level": 3,
+        "text": "附录A 跨章复习检查清单",
+        "anchor": "h___a-________",
+        "source": "概率论与数理统计.md",
+        "line": 1315
+      },
+      {
+        "level": 3,
+        "text": "附录B 建议复习顺序",
+        "anchor": "h___b-______",
+        "source": "概率论与数理统计.md",
+        "line": 1333
+      }
+    ],
+    "warnings": [],
+    "mermaid": [],
+    "images": 0,
+    "tables": 8,
+    "code_blocks": 0,
+    "formulas": 718,
+    "external_links": 0
+  },
+  "word": {
+    "input": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\.build\\概率论与数理统计\\概率论与数理统计.building.docx",
+    "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\.build\\概率论与数理统计\\概率论与数理统计.raw.pdf",
+    "wordVersion": "16.0",
+    "pages": 43,
+    "tablesOfContents": [
+      {
+        "index": 1,
+        "paragraphs": 62,
+        "textCharacters": 1067,
+        "includeHyperlinks": true
+      }
+    ],
+    "bookmarks": 61,
+    "hyperlinks": 61,
+    "pdfBytes": 1291355,
+    "updatedFields": true,
+    "exported": true
+  },
+  "verificationReport": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\概率论与数理统计.verify.json",
+  "samplesDir": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\概率论与数理统计_抽样页",
+  "capabilities": {
+    "python": "C:\\Python314\\python.exe",
+    "pythonVersion": "3.14.7",
+    "dependencies": {
+      "python-docx": true,
+      "pypdf": true,
+      "Pillow": true
+    },
+    "wordProgID": true,
+    "powershell": "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\powershell.EXE",
+    "mmdc": null,
+    "node": "C:\\Program Files\\nodejs\\node.EXE",
+    "nodeVersion": "v24.21.0",
+    "browser": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+    "mermaidRenderer": "built-in SVG subset + local Chrome/Edge PNG rasterizer",
+    "pymupdfAvailable": true,
+    "pymupdfProbes": [
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\样张\\页面对照\\_renderer\\lib",
+        "returncode": 0,
+        "detail": "2.2"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\教材\\tools\\.runtime\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf-runtime",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      },
+      {
+        "directory": "E:\\dsh结算\\study\\_tmp\\pymupdf",
+        "returncode": 1,
+        "detail": "Traceback (most recent call last):\n  File \"<string>\", line 1, in <module>\n    import sys; sys.path.insert(0, sys.argv[1]); import fitz; print(fitz.__version__)\n                                                 ^^^^^^^^^^^\nModuleNotFoundError: No module named 'fitz'"
+      }
+    ]
+  },
+  "passed": true,
+  "errors": [],
+  "warnings": []
+}

@@ -1,0 +1,55 @@
+{
+  "subject": "管理信息系统",
+  "passed": true,
+  "pages": 39,
+  "formulas": 0,
+  "answerSpaces": 67,
+  "expectedAnswerSpaces": 67,
+  "source": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\管理信息系统\\管理信息系统.md",
+  "sourceSha256": "1927819db15ca4c5dbc0e941f52c7e5a82925bccb8c6af7427ad887fc040d577",
+  "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\管理信息系统.pdf",
+  "pdfSha256": "766d1cc294b8aa76b41a30dec5f54d3299c8f3c2a2d0e92827ea7b767ede98c3",
+  "tocEntries": 48,
+  "bookmarks": 45,
+  "externalLinks": 0,
+  "internalLinks": 46,
+  "sectionGeometry": {
+    "sections": [
+      {
+        "pageWidthMm": 210.01,
+        "rightMarginMm": 17.0,
+        "usableWidthMm": 176.0
+      }
+    ],
+    "normalRightIndentMm": 53.99,
+    "headingAndTocRightIndentMm": {
+      "Heading 1": 53.0,
+      "Heading 2": 53.0,
+      "Heading 3": 53.0,
+      "TOC 11": 53.0,
+      "TOC 21": 53.0,
+      "TOC 31": 53.0
+    },
+    "effectiveNormalRightBlankMmAfterSafety": 69.99
+  },
+  "checks": {
+    "singleSource": true,
+    "sourceHash": true,
+    "pdfBytes": true,
+    "baseVerifier": true,
+    "pageCount": true,
+    "formulaCount": true,
+    "answerSpaces": true,
+    "noAnswers": true,
+    "tocAndBookmarks": true,
+    "rasterNoErrors": true,
+    "noTextOverflow": true,
+    "noRightMarginOverflow": true,
+    "noTinyShortPage": true,
+    "rightIndent53Mm": true,
+    "effectiveRightBlankAtLeast53Mm": true,
+    "docxReadable": true
+  },
+  "verifierErrors": [],
+  "verifierWarnings": []
+}

@@ -1,0 +1,55 @@
+{
+  "subject": "概率论与数理统计",
+  "passed": true,
+  "pages": 43,
+  "formulas": 718,
+  "answerSpaces": 18,
+  "expectedAnswerSpaces": 18,
+  "source": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\概率论与数理统计\\概率论与数理统计.md",
+  "sourceSha256": "ee3bfae6dbccbac309789f6d409e6eba9f51b9f1558c109223ef41dd93a73203",
+  "pdf": "E:\\dsh结算\\study\\总结\\期末复习\\导出\\概率论与数理统计.pdf",
+  "pdfSha256": "1237451d2568ae4060eebb5fb32fd5c2827e61d318a088648cd63c40bdb041bb",
+  "tocEntries": 64,
+  "bookmarks": 61,
+  "externalLinks": 0,
+  "internalLinks": 61,
+  "sectionGeometry": {
+    "sections": [
+      {
+        "pageWidthMm": 210.01,
+        "rightMarginMm": 17.0,
+        "usableWidthMm": 176.0
+      }
+    ],
+    "normalRightIndentMm": 53.99,
+    "headingAndTocRightIndentMm": {
+      "Heading 1": 53.0,
+      "Heading 2": 53.0,
+      "Heading 3": 53.0,
+      "TOC 11": 53.0,
+      "TOC 21": 53.0,
+      "TOC 31": 53.0
+    },
+    "effectiveNormalRightBlankMmAfterSafety": 69.99
+  },
+  "checks": {
+    "singleSource": true,
+    "sourceHash": true,
+    "pdfBytes": true,
+    "baseVerifier": true,
+    "pageCount": true,
+    "formulaCount": true,
+    "answerSpaces": true,
+    "noAnswers": true,
+    "tocAndBookmarks": true,
+    "rasterNoErrors": true,
+    "noTextOverflow": true,
+    "noRightMarginOverflow": true,
+    "noTinyShortPage": true,
+    "rightIndent53Mm": true,
+    "effectiveRightBlankAtLeast53Mm": true,
+    "docxReadable": true
+  },
+  "verifierErrors": [],
+  "verifierWarnings": []
+}

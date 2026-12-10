@@ -337,6 +337,22 @@ class DocxRenderer:
         self._add_inlines(p, parse_inline_with_refs(strip_html(block.text), document))
 
     def _block_quote(self, block: Block, document: Document) -> None:
+        # Review workbooks can request answer space without printing ruled boxes.
+        # The marker is consumed here and never appears in the delivered PDF.
+        answer_space = re.fullmatch(r"\s*【作答留白：(\d+)行?】\s*", block.text)
+        if answer_space:
+            lines = min(10, max(1, int(answer_space.group(1))))
+            p = self.doc.add_paragraph()
+            p.paragraph_format.right_indent = Mm(self.options.right_indent_mm + BODY_TEXT_SAFETY_MM)
+            p.paragraph_format.space_before = Pt(3)
+            p.paragraph_format.space_after = Pt(0)
+            self._format_run(p.add_run("作答："), 9.5, MUTED)
+            blank = self.doc.add_paragraph()
+            blank.paragraph_format.right_indent = Mm(self.options.right_indent_mm + BODY_TEXT_SAFETY_MM)
+            blank.paragraph_format.space_before = blank.paragraph_format.space_after = Pt(0)
+            blank.paragraph_format.line_spacing = Pt(lines * 18)
+            self._format_run(blank.add_run(" "), 9.5, MUTED)
+            return
         p = self.doc.add_paragraph()
         pf = p.paragraph_format
         pf.left_indent = Mm(5)
@@ -568,15 +584,20 @@ class DocxRenderer:
 
     def _add_math(self, paragraph, source: str, size: float = 10.5, bold: bool = False) -> None:
         for text, script, upright in latex_to_runs(source):
-            run = self._format_run(paragraph.add_run(text), size, TEXT, bold, not upright)
-            run.font.name = "Cambria Math"
-            fonts = run._r.get_or_add_rPr().rFonts
-            for name in ("ascii", "hAnsi", "eastAsia"):
-                fonts.set(qn(f"w:{name}"), "Cambria Math")
-            if script == "sub":
-                run.font.subscript = True
-            elif script == "sup":
-                run.font.superscript = True
+            for index, part in enumerate(text.split("\n")):
+                if index:
+                    paragraph.add_run().add_break()
+                if not part:
+                    continue
+                run = self._format_run(paragraph.add_run(part), size, TEXT, bold, not upright)
+                run.font.name = "Cambria Math"
+                fonts = run._r.get_or_add_rPr().rFonts
+                for name in ("ascii", "hAnsi", "eastAsia"):
+                    fonts.set(qn(f"w:{name}"), "Cambria Math")
+                if script == "sub":
+                    run.font.subscript = True
+                elif script == "sup":
+                    run.font.superscript = True
         self.formula_count += 1
 
     def _add_hyperlink(self, paragraph, token: Inline, size: float, color: str,
