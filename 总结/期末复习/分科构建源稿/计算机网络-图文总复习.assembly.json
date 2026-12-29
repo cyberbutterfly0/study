@@ -1,0 +1,208 @@
+{
+  "subject": "计算机网络-图文总复习",
+  "originalSource": "E:\\dsh结算\\study\\总结\\期末复习\\源稿\\计算机网络-图文总复习.md",
+  "originalSourceSha256": "00f01ff5ffb6b42be193954a53e2a22816ed9bdba742d46b78d01b0585156f64",
+  "buildSource": "E:\\dsh结算\\study\\总结\\期末复习\\分科构建源稿\\计算机网络-图文总复习\\计算机网络-图文总复习.md",
+  "buildSourceSha256": "e6164e9bcaf8596638dee1a854e20fa33862b214996a60ea35800a8ac60b9b71",
+  "sourceFilesListed": [
+    "计算机网络总复习2026-2027-1.pptx",
+    "第1章 概述.pptx",
+    "第2章 物理层.pptx",
+    "第3章 数据链路层.pptx",
+    "第4章 网络层.pptx",
+    "第5章 运输层.pptx",
+    "第6章 应用层.pptx"
+  ],
+  "answerSpaces": 24,
+  "images": 37,
+  "imageFiles": [
+    {
+      "caption": "原课件第1章第68页：电路交换举例，A、B经四个交换机通信",
+      "url": "assets/计算机网络/ch1-slide-068.png",
+      "sha256": "ac14ecf1386f65937794a9b59bd8b0191a0dbb0463de5bf7e2caf9220941b608"
+    },
+    {
+      "caption": "原课件第1章第79页：分组交换网示意图，H₂到H₆、H₁到H₅的路径",
+      "url": "assets/计算机网络/ch1-slide-079.png",
+      "sha256": "b880e89cdf03653c90b9e33c2470ec6521411314ead054f69cceacfc33d99e41"
+    },
+    {
+      "caption": "原课件第1章第86页：电路交换、报文交换、分组交换的比较",
+      "url": "assets/计算机网络/ch1-slide-086.png",
+      "sha256": "6d63c4199b4929f94c7f0f0d8291ea7a0762b6a4488a4803adf200f31bd8acb8"
+    },
+    {
+      "caption": "原课件第1章第109页：四种时延产生的位置",
+      "url": "assets/计算机网络/ch1-slide-109.png",
+      "sha256": "bbd4484add3b9a8249ca1f027c7e7119c6dacf4d4f00991d34f288c4e379f128"
+    },
+    {
+      "caption": "原课件第1章第147页：五层体系结构与数据封装",
+      "url": "assets/计算机网络/ch1-slide-147.png",
+      "sha256": "d8ef74c578c2e63c98d1e27e40c7eeeb6c1cba4ee8790fe96818915bb0cbed88"
+    },
+    {
+      "caption": "原课件第2章第38页：TDM（时分多路复用）的周期性时隙",
+      "url": "assets/计算机网络/ch2-slide-038.png",
+      "sha256": "ccb13f69406c20ca1fca8d26511756aef4ee57b596e9c2496a41048e1eda932e"
+    },
+    {
+      "caption": "原课件第2章第43页：CDMA码片序列与发送例题",
+      "url": "assets/计算机网络/ch2-slide-043.png",
+      "sha256": "31952bfd53a38ec384ac1b1f352c62df8460519a0105af773ee8dde224657688"
+    },
+    {
+      "caption": "原课件第2章第46页：CDMA（码分多址）工作原理，连续发送1、1、0",
+      "url": "assets/计算机网络/ch2-slide-046.png",
+      "sha256": "ee39b12dc1438380668d108531c8e931e2e8e38db03d0b338f435dcaa3a55d09"
+    },
+    {
+      "caption": "原课件第3章第25页：零比特填充与删除例题",
+      "url": "assets/计算机网络/ch3-slide-025.png",
+      "sha256": "dbaa8ee118186acabda933b50bda671aa264128c43902093d8b88dc98f6f5d7e"
+    },
+    {
+      "caption": "原课件第3章第13页：循环冗余检验发送与接收示意",
+      "url": "assets/计算机网络/ch3-slide-013.png",
+      "sha256": "3955dc1039fd745a4f578a023f97dcbf17d4c9dd25fe58eec67833180bfffd34"
+    },
+    {
+      "caption": "原课件第3章第45页：为什么要进行碰撞检测",
+      "url": "assets/计算机网络/ch3-slide-045.png",
+      "sha256": "9e1c88f33d6b56a16b3e1d3d2c42d0fdd03c7ba2cd515de84aba91c0a9818a9f"
+    },
+    {
+      "caption": "原课件第3章第47页：争用期（碰撞窗口）",
+      "url": "assets/计算机网络/ch3-slide-047.png",
+      "sha256": "6e1681d04d87c40ebaefe3ff7dc56ed7f8f5bccf89a30f473939a97d2efb3659"
+    },
+    {
+      "caption": "原课件第3章第69页：集线器扩展以太网，三个碰撞域合并为一个",
+      "url": "assets/计算机网络/ch3-slide-069.png",
+      "sha256": "4fe956423b1c0b058842f8c5fd1c1350de1213e907c821f08f95176d785ab2a6"
+    },
+    {
+      "caption": "原课件第3章第82页：冗余链路导致帧循环，需要生成树协议",
+      "url": "assets/计算机网络/ch3-slide-082.png",
+      "sha256": "aaacd8c4793a546d34568fcdc026f4d00a15f40b511c92a85882990d765a9154"
+    },
+    {
+      "caption": "原课件第3章第77页：网桥自学习与转发表例题（一）",
+      "url": "assets/计算机网络/ch3-slide-077.png",
+      "sha256": "229e4a1b8de8e08626098132782b1f1a25ff7bba161908fed1b41cae6ed39975"
+    },
+    {
+      "caption": "原课件第3章第78页：网桥自学习与转发表例题（二）",
+      "url": "assets/计算机网络/ch3-slide-078.png",
+      "sha256": "3e0f5d9f47d7b50fcb7daa88fbdcfb50627c96f66f267afdc82514a430e24fb3"
+    },
+    {
+      "caption": "原课件第4章第67页：IP数据报分片例题（原始数据）",
+      "url": "assets/计算机网络/ch4-slide-067.png",
+      "sha256": "08db1127e425891b0579d0e44ee0bd5359e065640d5a58304d706cc5a931c8fd"
+    },
+    {
+      "caption": "原课件第4章第68页：IP数据报分片例题（分片结果）",
+      "url": "assets/计算机网络/ch4-slide-068.png",
+      "sha256": "6c5cb0217d4df070121318e0cb610625076168234cc21f1d5a3aa34d957f14bf"
+    },
+    {
+      "caption": "原课件第4章第69页：IP数据报分片例题（字段核对）",
+      "url": "assets/计算机网络/ch4-slide-069.png",
+      "sha256": "cdf77ee61e34f1d6410455a2baea70ee2d512dcfe0fa9152ae168f0b3d39a835"
+    },
+    {
+      "caption": "原课件第4章第44页：IP（网际协议）地址与硬件地址的区别",
+      "url": "assets/计算机网络/ch4-slide-044.png",
+      "sha256": "71d00ad94c3176d4dca58f76168dda433500ba249a859dd50278d39440f4883c"
+    },
+    {
+      "caption": "原课件第4章第94页：路由器分组转发算法",
+      "url": "assets/计算机网络/ch4-slide-094.png",
+      "sha256": "09ffe2d071fa77706032e71a3a132518a6956ebba96aad58694f01c894f094d1"
+    },
+    {
+      "caption": "原课件第4章第92页：默认路由举例",
+      "url": "assets/计算机网络/ch4-slide-092.png",
+      "sha256": "5b51add47e3a810cac99f5506d3438171b46093ea16a6fba511597f0778eb183"
+    },
+    {
+      "caption": "原课件第4章第102页：划分为三个子网后，对外仍是一个网络",
+      "url": "assets/计算机网络/ch4-slide-102.png",
+      "sha256": "9002c481a96d9746601d1607f1e9ef17a65ccde2e444fc8da32af70c96ebd390"
+    },
+    {
+      "caption": "原课件第4章第111页：子网掩码求网络地址例题（一）",
+      "url": "assets/计算机网络/ch4-slide-111.png",
+      "sha256": "f9d9bc9c0ba9ce97af0dc020a8d3dbbd71959c9e3fb237fcfbe85c73ce6a20a1"
+    },
+    {
+      "caption": "原课件第4章第112页：子网掩码求网络地址例题（二）",
+      "url": "assets/计算机网络/ch4-slide-112.png",
+      "sha256": "08ac36f1d2768a59f71fd5e71e29a13ecfdcc29edca29c476b6df96ddae0195d"
+    },
+    {
+      "caption": "原课件第4章第122页：CIDR地址块与聚合例题（一）",
+      "url": "assets/计算机网络/ch4-slide-122.png",
+      "sha256": "6897a4a5781f81e4c8e39135b04013730a46c6f6e1a8f077e6a38197f47eabc5"
+    },
+    {
+      "caption": "原课件第4章第123页：CIDR地址块与聚合例题（二）",
+      "url": "assets/计算机网络/ch4-slide-123.png",
+      "sha256": "6272bed3249462d5b122dac51b1ced4dfa8080ed01afb2bf85293951bed8e7f2"
+    },
+    {
+      "caption": "原课件第5章第27页：UDP（用户数据报协议）的首部格式",
+      "url": "assets/计算机网络/ch5-slide-027.png",
+      "sha256": "11ee8914f0a67dc411ec78628916e62fa6f18bfe1ae508e43059a448fa672750"
+    },
+    {
+      "caption": "原课件第5章第31页：TCP（传输控制协议）面向字节流的概念",
+      "url": "assets/计算机网络/ch5-slide-031.png",
+      "sha256": "faa55186c01d4c989bb2f269939311e1b5fb1a474dd8b6dc8e177c5c45e03d8c"
+    },
+    {
+      "caption": "原课件第5章第47页：停止等待协议的信道利用率",
+      "url": "assets/计算机网络/ch5-slide-047.png",
+      "sha256": "a080ef22e0391c0aa07a3c8a25465cf245dd8b740b2ef045f9a4559824d5f41a"
+    },
+    {
+      "caption": "原课件第5章第39页：停止等待的无差错正常传输",
+      "url": "assets/计算机网络/ch5-slide-039.png",
+      "sha256": "af06018c90889182933cfb3975bfe3abb24baf705eb3003e964cd9eaccff62b8"
+    },
+    {
+      "caption": "原课件第5章第41页：分组丢失后的超时重传",
+      "url": "assets/计算机网络/ch5-slide-041.png",
+      "sha256": "15613d716a578eed1e0f655141f15d7d8334205d3fb302c205920758418217ef"
+    },
+    {
+      "caption": "原课件第5章第44页：确认丢失与确认迟到",
+      "url": "assets/计算机网络/ch5-slide-044.png",
+      "sha256": "eb09ddff9cc1e9833baddfe0911d9e2103115e57aeee11cb7cff61bffd59deb4"
+    },
+    {
+      "caption": "原课件第6章第25页：DNS递归查询与迭代查询",
+      "url": "assets/计算机网络/ch6-slide-025.png",
+      "sha256": "06ac01f0710de3e70c139be2404ddae1587e6b14ddfc1c5b1678912b74dcd68c"
+    },
+    {
+      "caption": "原课件第6章第54页：浏览器与万维网服务器交互",
+      "url": "assets/计算机网络/ch6-slide-054.png",
+      "sha256": "2ef60da5162eadf571a6d4b462034c66d5068f467d9b64630920e406cef65e91"
+    },
+    {
+      "caption": "原课件第6章第93页：电子邮件发送与接收流程",
+      "url": "assets/计算机网络/ch6-slide-093.png",
+      "sha256": "3e8afeac43d54ba2896a67d1ebd6358d9efc55f556b6d70476cf5ca1f680ed6b"
+    },
+    {
+      "caption": "原课件第6章第108页：基于万维网的电子邮件，HTTP（超文本传送协议）—SMTP（简单邮件传送协议）—HTTP（超文本传送协议）",
+      "url": "assets/计算机网络/ch6-slide-108.png",
+      "sha256": "fde877293150641cac77dbe269478e13ca7042615e1d1c65be6c03444cdf5ebd"
+    }
+  ],
+  "examples": 19,
+  "formulas": 40,
+  "chapters": 6
+}
